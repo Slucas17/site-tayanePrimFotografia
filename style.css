@@ -1,0 +1,6812 @@
+/*
+ * TAYANE PRIM FOTOGRAFIA — FOLHA DE ESTILOS
+ * Organização:
+ * 1. Estilos base e estrutura geral
+ * 2. Componentes e secções das páginas
+ * 3. Adaptação para tablets e telemóveis (@media)
+ * 4. Identidade visual: cores, tipografia e texturas
+ * 5. Estados de interação, formulários e ícones sociais
+ *
+ * As regras abaixo controlam a apresentação visual. Os comportamentos
+ * interativos (menu e atualização do ano) estão documentados em script.js.
+ */
+
+* {
+
+    box-sizing: border-box;
+
+}
+
+html {
+
+    scroll-behavior: smooth;
+
+    scroll-padding-top: 90px;
+
+}
+
+body {
+
+    margin: 0;
+
+    background: #eee9e1;
+
+    color: #302820;
+
+    font-family: Manrope,Arial,sans-serif;
+
+    font-size: 15px;
+
+    line-height: 1.75;
+
+}
+
+a {
+
+    color: inherit;
+
+    text-decoration: none;
+
+}
+
+img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+.site-header {
+
+    height: 88px;
+
+    padding: 0 6.5%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    border-bottom: 1px solid rgba(69,54,42,.14);
+
+    background: #eee9e1;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 10;
+
+}
+
+.brand {
+
+    display: flex;
+
+    flex-direction: column;
+
+    line-height: 1.1;
+
+    letter-spacing: .16em;
+
+}
+
+.brand-name {
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+}
+
+.main-nav {
+
+    display: flex;
+
+    gap: 32px;
+
+    align-items: center;
+
+    font-size: 11px;
+
+    letter-spacing: .04em;
+
+}
+
+.main-nav a {
+
+    transition: opacity .2s;
+
+}
+
+.main-nav a:hover,.footer-links a:hover {
+
+    opacity: .55;
+
+}
+
+.nav-contact {
+
+    border: 1px solid #80634f;
+
+    padding: 10px 15px;
+
+}
+
+.nav-contact span,.text-link span {
+
+    margin-left: 8px;
+
+}
+
+.menu-toggle {
+
+    display: none;
+
+    background: none;
+
+    border: 0;
+
+    font-size: 25px;
+
+    color: #302820;
+
+}
+
+.hero {
+
+    padding: 42px 6.5% 90px;
+
+    display: grid;
+
+    grid-template-columns: 1.2fr .8fr;
+
+    gap: 7%;
+
+    align-items: center;
+
+    position: relative;
+
+    min-height: 650px;
+
+}
+
+.hero-image {
+
+    height: 570px;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.hero-image img {
+
+    object-position: center 35%;
+
+}
+
+.hero-note {
+
+    position: absolute;
+
+    bottom: 18px;
+
+    left: 18px;
+
+    background: #eee9e1;
+
+    padding: 8px 12px;
+
+    font-size: 9px;
+
+    letter-spacing: .16em;
+
+}
+
+.hero-copy {
+
+    padding: 20px 4% 20px 0;
+
+}
+
+.eyebrow {
+
+    font-size: 9px;
+
+    letter-spacing: .2em;
+
+    font-weight: 700;
+
+    color: #80634f;
+
+    margin: 0 0 22px;
+
+}
+
+.hero h1,h2,h3 {
+
+    font-weight: 400;
+
+    line-height: 1.08;
+
+    margin: 0;
+
+    font-family: "DM Serif Display",Georgia,serif;
+
+}
+
+.hero h1 {
+
+    font-size: clamp(54px,6.3vw,92px);
+
+    letter-spacing: -.035em;
+
+}
+
+.hero h1 em,h2 em,h3 em,.site-footer em {
+
+    font-weight: 400;
+
+    color: #80634f;
+
+}
+
+.intro {
+
+    font-size: 15px;
+
+    max-width: 330px;
+
+    margin: 27px 0 35px;
+
+    color: #62564b;
+
+}
+
+.text-link {
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: .16em;
+
+    border-bottom: 1px solid #a68c77;
+
+    padding-bottom: 9px;
+
+    display: inline-block;
+
+}
+
+.hero-index {
+
+    position: absolute;
+
+    bottom: 35px;
+
+    right: 6.5%;
+
+    font-size: 9px;
+
+    letter-spacing: .15em;
+
+    color: #887a6d;
+
+}
+
+.section-wrap {
+
+    padding: 105px 10%;
+
+}
+
+.manifesto {
+
+    background: #e5ded4;
+
+}
+
+.manifesto-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr .8fr;
+
+    gap: 12%;
+
+    align-items: start;
+
+}
+
+.manifesto h2,.section-heading h2,.portfolio h2,.about h2 {
+
+    font-size: clamp(42px,5vw,68px);
+
+    letter-spacing: -.025em;
+
+}
+
+.manifesto-grid>div {
+
+    max-width: 470px;
+
+    color: #62564b;
+
+    font-size: 14px;
+
+}
+
+.manifesto-grid>div p:first-child {
+
+    margin-top: 5px;
+
+}
+
+.universes {
+
+    padding-bottom: 120px;
+
+}
+
+.section-heading {
+
+    text-align: center;
+
+    margin-bottom: 55px;
+
+}
+
+.section-heading .eyebrow {
+
+    margin-bottom: 20px;
+
+}
+
+.universe-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 34px;
+
+}
+
+.universe-card {
+
+    display: block;
+
+}
+
+.card-image {
+
+    height: 430px;
+
+    overflow: hidden;
+
+    background: #d6c9ba;
+
+}
+
+.card-image img {
+
+    transition: transform .7s;
+
+}
+
+.universe-card:hover .card-image img {
+
+    transform: scale(1.035);
+
+}
+
+.card-meta {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    font-size: 9px;
+
+    letter-spacing: .16em;
+
+    color: #80634f;
+
+    margin: 22px 0 16px;
+
+}
+
+.universe-card h3 {
+
+    font-size: 46px;
+
+}
+
+.universe-card p {
+
+    font-size: 13px;
+
+    color: #62564b;
+
+    max-width: 440px;
+
+    margin: 20px 0 25px;
+
+}
+
+.portfolio {
+
+    background: #e5ded4;
+
+}
+
+.portfolio-head {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: end;
+
+    margin-bottom: 50px;
+
+}
+
+.portfolio-head>p {
+
+    max-width: 330px;
+
+    color: #62564b;
+
+    font-size: 13px;
+
+    margin: 0 0 5px;
+
+}
+
+.portfolio-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr;
+
+    grid-auto-rows: 250px;
+
+    gap: 16px;
+
+}
+
+.portfolio-item {
+
+    margin: 0;
+
+    overflow: hidden;
+
+    background: #d5c9bb;
+
+}
+
+.portfolio-item img {
+
+    transition: transform .7s;
+
+}
+
+.portfolio-item:hover img {
+
+    transform: scale(1.04);
+
+}
+
+.portfolio-item.tall {
+
+    grid-row: span 2;
+
+}
+
+.portfolio-item.wide {
+
+    grid-column: span 2;
+
+}
+
+.portfolio-note {
+
+    font-size: 8px;
+
+    letter-spacing: .16em;
+
+    color: #8a7b6e;
+
+    margin-top: 22px;
+
+}
+
+.about {
+
+    display: grid;
+
+    grid-template-columns: .9fr 1.1fr;
+
+    gap: 10%;
+
+    align-items: center;
+
+}
+
+.about-image {
+
+    height: 560px;
+
+    background: #d7cabe;
+
+}
+
+.about-copy {
+
+    max-width: 500px;
+
+}
+
+.about-copy h2 {
+
+    margin-bottom: 28px;
+
+}
+
+.about-copy>p:not(.eyebrow) {
+
+    font-size: 13px;
+
+    color: #62564b;
+
+    margin: 0 0 16px;
+
+}
+
+.about-copy .text-link {
+
+    margin-top: 18px;
+
+}
+
+.closing {
+
+    background: #80634f;
+
+    color: #f3eee7;
+
+    text-align: center;
+
+    padding: 105px 20px 115px;
+
+}
+
+.closing .eyebrow {
+
+    color: #e2cdb9;
+
+}
+
+.closing h2 {
+
+    font-size: clamp(48px,6vw,78px);
+
+}
+
+.closing h2 em {
+
+    color: #e2cdb9;
+
+}
+
+.closing>p:not(.eyebrow) {
+
+    max-width: 480px;
+
+    margin: 25px auto 30px;
+
+    color: #eee3d8;
+
+    font-size: 13px;
+
+}
+
+.button-link {
+
+    display: inline-block;
+
+    border: 1px solid #eee3d8;
+
+    padding: 13px 20px;
+
+    font-size: 9px;
+
+    letter-spacing: .16em;
+
+    font-weight: 700;
+
+}
+
+.button-link span {
+
+    margin-left: 12px;
+
+}
+
+.site-footer {
+
+    padding: 55px 6.5% 25px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1.2fr 2fr;
+
+    gap: 35px;
+
+    align-items: start;
+
+}
+
+.site-footer>p {
+
+    font-size: 11px;
+
+    color: #62564b;
+
+    margin: 0;
+
+}
+
+.footer-links {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    font-size: 10px;
+
+}
+
+.site-footer small {
+
+    grid-column: 1/-1;
+
+    border-top: 1px solid rgba(69,54,42,.16);
+
+    padding-top: 18px;
+
+    margin-top: 20px;
+
+    font-size: 9px;
+
+    color: #887a6d;
+
+}
+
+@media (max-width:850px) {
+
+    .main-nav {
+
+        gap: 15px;
+
+    }
+
+    .hero {
+
+        min-height: 560px;
+
+        gap: 5%;
+
+    }
+
+    .hero-image {
+
+        height: 470px;
+
+    }
+
+    .section-wrap {
+
+        padding: 80px 7%;
+
+    }
+
+    .card-image {
+
+        height: 340px;
+
+    }
+
+    .site-footer {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+    .footer-links {
+
+        grid-column: 1/-1;
+
+        justify-content: flex-start;
+
+    }
+
+    .site-footer small {
+
+        grid-column: 1/-1;
+
+    }
+
+}
+
+@media (max-width:650px) {
+
+    .site-header {
+
+        height: 75px;
+
+        padding: 0 6%;
+
+    }
+
+    .menu-toggle {
+
+        display: block;
+
+    }
+
+    .main-nav {
+
+        display: none;
+
+        position: absolute;
+
+        top: 75px;
+
+        left: 0;
+
+        right: 0;
+
+        background: #eee9e1;
+
+        padding: 22px 7% 28px;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        border-bottom: 1px solid rgba(69,54,42,.15);
+
+    }
+
+    .main-nav.open {
+
+        display: flex;
+
+    }
+
+    .hero {
+
+        padding: 24px 6% 75px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 28px;
+
+        align-items: stretch;
+
+    }
+
+    .hero-image {
+
+        height: 390px;
+
+    }
+
+    .hero-copy {
+
+        padding: 0 3%;
+
+    }
+
+    .hero h1 {
+
+        font-size: 58px;
+
+    }
+
+    .hero-index {
+
+        bottom: 25px;
+
+        right: 7%;
+
+    }
+
+    .section-wrap {
+
+        padding: 72px 7%;
+
+    }
+
+    .manifesto-grid,.universe-grid,.about {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+    }
+
+    .manifesto h2,.section-heading h2,.portfolio h2,.about h2 {
+
+        font-size: 47px;
+
+    }
+
+    .section-heading {
+
+        text-align: left;
+
+        margin-bottom: 35px;
+
+    }
+
+    .card-image {
+
+        height: 390px;
+
+    }
+
+    .universe-grid {
+
+        gap: 48px;
+
+    }
+
+    .portfolio-head {
+
+        display: block;
+
+    }
+
+    .portfolio-head>p {
+
+        margin-top: 22px;
+
+    }
+
+    .portfolio-grid {
+
+        grid-template-columns: 1fr 1fr;
+
+        grid-auto-rows: 190px;
+
+        gap: 10px;
+
+    }
+
+    .portfolio-item.tall {
+
+        grid-row: span 2;
+
+    }
+
+    .portfolio-item.wide {
+
+        grid-column: span 2;
+
+    }
+
+    .about-image {
+
+        height: 420px;
+
+        order: 0;
+
+    }
+
+    .about-copy {
+
+        order: 1;
+
+    }
+
+    .closing {
+
+        padding: 80px 8%;
+
+    }
+
+    .closing h2 {
+
+        font-size: 52px;
+
+    }
+
+    .site-footer {
+
+        padding: 45px 7% 22px;
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .site-footer>p,.footer-links,.site-footer small {
+
+        grid-column: 1;
+
+    }
+
+    .footer-links {
+
+        justify-content: flex-start;
+
+        gap: 14px 20px;
+
+    }
+
+}
+
+.page-hero {
+
+    padding-top: 100px;
+
+    padding-bottom: 70px;
+
+}
+
+.page-hero h1 {
+
+    font-family: "DM Serif Display",Georgia,serif;
+
+    font-size: clamp(48px,6vw,82px);
+
+    font-weight: 400;
+
+    line-height: 1.08;
+
+    max-width: 950px;
+
+}
+
+.page-hero .intro {
+
+    max-width: 560px;
+
+    margin-top: 28px;
+
+}
+
+.contact-layout {
+
+    display: grid;
+
+    grid-template-columns: .8fr 1.2fr;
+
+    gap: 12%;
+
+}
+
+.contact-layout h2 {
+
+    font-size: clamp(42px,5vw,65px);
+
+}
+
+.contact-layout p {
+
+    color: #62564b;
+
+    font-size: 13px;
+
+}
+
+.contact-details {
+
+    line-height: 2.2 !important;
+
+    letter-spacing: .08em;
+
+    font-size: 10px !important;
+
+    margin-top: 35px;
+
+}
+
+.contact-form {
+
+    display: grid;
+
+    gap: 18px;
+
+}
+
+.contact-form label {
+
+    display: grid;
+
+    gap: 7px;
+
+    font-size: 10px;
+
+    letter-spacing: .1em;
+
+    text-transform: uppercase;
+
+    color: #80634f;
+
+}
+
+.contact-form input,.contact-form select,.contact-form textarea {
+
+    width: 100%;
+
+    border: 0;
+
+    border-bottom: 1px solid #b9a998;
+
+    background: transparent;
+
+    padding: 12px 2px;
+
+    font: 14px Manrope,Arial;
+
+    color: #302820;
+
+    outline: none;
+
+    border-radius: 0;
+
+}
+
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus {
+
+    border-color: #80634f;
+
+}
+
+.contact-form textarea {
+
+    resize: vertical;
+
+}
+
+.form-button {
+
+    background: #80634f;
+
+    color: #f3eee7;
+
+    cursor: pointer;
+
+    justify-self: start;
+
+}
+
+.contact-form small {
+
+    font-size: 10px;
+
+    color: #887a6d;
+
+}
+
+@media (max-width:650px) {
+
+    .contact-layout {
+
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+    }
+
+    .page-hero {
+
+        padding-top: 70px;
+
+    }
+
+}
+
+/* HOME — composição editorial baseada na referência visual enviada */
+
+.home-page {
+
+    background: #f3eee8;
+
+    color: #211912;
+
+}
+
+.home-page .site-header {
+
+    height: 56px;
+
+    padding: 0 7%;
+
+    background: #f3eee8;
+
+    border: 0;
+
+    box-shadow: 0 1px 5px rgba(40,28,18,.05);
+
+}
+
+.home-page .brand {
+
+    flex-direction: row;
+
+    align-items: center;
+
+    gap: 10px;
+
+    letter-spacing: 0;
+
+}
+
+.home-page .brand-mark {
+
+    font-family: "DM Serif Display",Georgia,serif;
+
+    font-style: italic;
+
+    font-size: 34px;
+
+    line-height: 1;
+
+    color: #3c2b20;
+
+    letter-spacing: -.12em;
+
+}
+
+.home-page .brand-name {
+
+    font-family: "DM Serif Display",Georgia,serif;
+
+    font-size: 17px;
+
+    font-weight: 400;
+
+    letter-spacing: .08em;
+
+}
+
+.home-page 
+.home-page .main-nav {
+
+    gap: 30px;
+
+    font-size: 10px;
+
+    color: #211912;
+
+}
+
+.home-page .main-nav a {
+
+    padding: 18px 0;
+
+    white-space: nowrap;
+
+}
+
+.home-page .main-nav a.active {
+
+    border-bottom: 1px solid #6f4a32;
+
+}
+
+.home-page .nav-contact {
+
+    border: 0;
+
+    padding: 18px 0;
+
+}
+
+.header-social {
+
+    display: flex;
+
+    gap: 14px;
+
+    font-size: 18px;
+
+    line-height: 1;
+
+}
+
+.header-social a {
+
+    display: block;
+
+}
+
+.home-page .hero {
+
+    display: block;
+
+    position: relative;
+
+    height: 280px;
+
+    min-height: 280px;
+
+    padding: 0;
+
+    overflow: hidden;
+
+}
+
+.home-page .hero-background {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center 42%;
+
+}
+
+.home-page .hero:after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(90deg,rgba(244,235,222,.76) 0%,rgba(244,235,222,.38) 38%,rgba(244,235,222,0) 68%);
+
+}
+
+.home-page .hero-copy {
+
+    position: absolute;
+
+    z-index: 1;
+
+    left: 8%;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    padding: 0;
+
+    max-width: 440px;
+
+}
+
+.home-page .hero h1 {
+
+    font-size: clamp(42px,4.2vw,58px);
+
+    line-height: .98;
+
+    letter-spacing: -.035em;
+
+    color: #24180f;
+
+}
+
+.home-page .hero h1 em {
+
+    color: inherit;
+
+}
+
+.home-page .hero .intro {
+
+    font-size: 14px;
+
+    line-height: 1.45;
+
+    max-width: 360px;
+
+    margin: 14px 0 17px;
+
+    color: #211912;
+
+}
+
+.hero-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    background: #70472e;
+
+    color: #fff8f0;
+
+    padding: 10px 18px;
+
+    font-size: 10px;
+
+    letter-spacing: .01em;
+
+}
+
+.hero-button span {
+
+    font-size: 16px;
+
+}
+
+.manifesto-home {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1.05fr;
+
+    gap: 6.5%;
+
+    align-items: center;
+
+    padding: 25px 5.2%;
+
+    background: #f3eee8;
+
+}
+
+.manifesto-photo {
+
+    height: 210px;
+
+    overflow: hidden;
+
+}
+
+.manifesto-photo img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+.manifesto-copy {
+
+    padding: 5px 0;
+
+}
+
+.home-page .eyebrow {
+
+    font-size: 8px;
+
+    letter-spacing: .38em;
+
+    font-weight: 600;
+
+    color: #60452f;
+
+    margin: 0 0 12px;
+
+}
+
+.manifesto-copy h2,.about-home-copy h2 {
+
+    font-size: clamp(27px,2.65vw,36px);
+
+    line-height: 1.05;
+
+    letter-spacing: -.02em;
+
+    color: #211912;
+
+}
+
+.manifesto-copy .short-rule {
+
+    display: block;
+
+    width: 34px;
+
+    border-top: 1px solid #79563d;
+
+    margin: 13px 0;
+
+}
+
+.manifesto-copy p:not(.eyebrow) {
+
+    font-size: 11px;
+
+    line-height: 1.55;
+
+    color: #302820;
+
+    margin: 8px 0;
+
+}
+
+.universes-home {
+
+    padding: 12px 2.4% 24px;
+
+    background: #f3eee8;
+
+}
+
+.home-page .section-heading {
+
+    text-align: center;
+
+    margin: 0 0 20px;
+
+}
+
+.home-page .section-heading .eyebrow {
+
+    margin-bottom: 8px;
+
+}
+
+.home-page .section-heading h2 {
+
+    font-size: 29px;
+
+    line-height: 1.1;
+
+}
+
+.universe-home-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 14px;
+
+}
+
+.universe-home-card {
+
+    height: 154px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    overflow: hidden;
+
+    border-radius: 5px;
+
+    background: #e8dfd5;
+
+}
+
+.universe-home-card>img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+.universe-card-copy {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+    padding: 12px 14px;
+
+}
+
+.universe-card-copy strong {
+
+    font-family: "DM Serif Display",Georgia,serif;
+
+    font-weight: 400;
+
+    font-size: 21px;
+
+    line-height: 1.1;
+
+    margin-bottom: 8px;
+
+}
+
+.universe-card-copy>span:not(.outline-link) {
+
+    font-size: 10px;
+
+    line-height: 1.4;
+
+    margin-bottom: 12px;
+
+}
+
+.outline-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    border: 1px solid #80634f;
+
+    border-radius: 4px;
+
+    padding: 8px 10px;
+
+    font-size: 9px;
+
+    line-height: 1.2;
+
+}
+
+.portfolio-home {
+
+    padding: 24px 2.4% 28px;
+
+    background: #f3eee8;
+
+}
+
+.portfolio-head {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 7%;
+
+    margin: 0 6.3% 18px;
+
+}
+
+.portfolio-head h2 {
+
+    font-size: 27px;
+
+    line-height: 1.1;
+
+}
+
+.portfolio-head>p {
+
+    font-size: 10px;
+
+    line-height: 1.5;
+
+    border-left: 1px solid #a68c77;
+
+    padding-left: 28px;
+
+    color: #40352d;
+
+}
+
+.portfolio-strip {
+
+    display: grid;
+
+    grid-template-columns: repeat(5,1fr);
+
+    gap: 4px;
+
+    height: 152px;
+
+}
+
+.portfolio-strip a {
+
+    display: block;
+
+    overflow: hidden;
+
+}
+
+.portfolio-strip img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .5s;
+
+}
+
+.portfolio-strip a:hover img {
+
+    transform: scale(1.04);
+
+}
+
+.center-button {
+
+    display: table;
+
+    margin: 16px auto 0;
+
+    background: #70472e;
+
+    color: #fff8f0;
+
+    padding: 10px 24px;
+
+    font-size: 10px;
+
+    border-radius: 2px;
+
+}
+
+.center-button span {
+
+    margin-left: 10px;
+
+}
+
+.portfolio-note {
+
+    text-align: center;
+
+    font-size: 8px;
+
+    color: #8a7b6e;
+
+    margin: 8px 0 0;
+
+    letter-spacing: .12em;
+
+}
+
+.portfolio-note a {
+
+    color: inherit;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: color .25s ease;
+
+}
+
+.portfolio-note a:hover {
+
+    color: #a96852;
+
+}
+
+.about-home {
+
+    display: grid;
+
+    grid-template-columns: .9fr 1.1fr;
+
+    gap: 5%;
+
+    align-items: center;
+
+    background: #f3eee8;
+
+}
+
+.about-home-image {
+
+    height: 265px;
+
+    overflow: hidden;
+
+}
+
+.about-home-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center 35%;
+
+}
+
+.about-home-copy {
+
+    padding: 20px 8% 20px 0;
+
+}
+
+.about-home-copy h2 {
+
+    max-width: 460px;
+
+    margin: 0 0 12px;
+
+}
+
+.about-home-copy>p:not(.eyebrow) {
+
+    font-size: 10px;
+
+    line-height: 1.5;
+
+    margin: 7px 0;
+
+    color: #302820;
+
+}
+
+.about-link {
+
+    margin-top: 7px;
+
+    min-width: 160px;
+
+}
+
+.closing-home {
+
+    min-height: 190px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+    padding: 24px 7%;
+
+    background: #735039;
+
+    color: #fff5e9;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.closing-home:before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(90deg,rgba(67,43,27,.75),rgba(67,43,27,.42));
+
+}
+
+.closing-home>div {
+
+    position: relative;
+
+    z-index: 1;
+
+    max-width: 530px;
+
+}
+
+.closing-home h2 {
+
+    font-size: clamp(28px,3vw,39px);
+
+    line-height: 1.1;
+
+    color: #fff5e9;
+
+}
+
+.closing-home p {
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+    max-width: 430px;
+
+    color: #fff1e2;
+
+    margin: 8px 0 14px;
+
+}
+
+.closing-home>img {
+
+    position: absolute;
+
+    right: 5%;
+
+    top: 50%;
+
+    bottom: auto;
+
+    width: 220px;
+
+    height: 165px;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transform: translateY(-50%);
+
+    mix-blend-mode: screen;
+
+    opacity: .72;
+
+}
+
+.home-page .site-footer {
+
+    background: #f3eee8;
+
+    padding: 26px 7% 16px;
+
+    grid-template-columns: 1fr 1.2fr 2fr;
+
+    gap: 25px;
+
+}
+
+.home-page .site-footer>p {
+
+    font-size: 10px;
+
+}
+
+.home-page .site-footer small {
+
+    font-size: 8px;
+
+}
+
+.developer-credit {
+
+    margin-left: 18px;
+
+}
+
+@media (max-width:850px) {
+
+    .home-page .site-header {
+
+        padding: 0 5%;
+
+    }
+
+    .home-page .main-nav {
+
+        gap: 12px;
+
+        font-size: 9px;
+
+    }
+
+    .header-social {
+
+        display: none;
+
+    }
+
+    .home-page .hero {
+
+        height: 300px;
+
+        min-height: 300px;
+
+    }
+
+    .manifesto-home {
+
+        gap: 4%;
+
+        padding: 22px 5%;
+
+    }
+
+    .universe-home-card {
+
+        height: 145px;
+
+    }
+
+    .universe-card-copy strong {
+
+        font-size: 18px;
+
+    }
+
+    .portfolio-strip {
+
+        height: 130px;
+
+    }
+
+    .about-home-image {
+
+        height: 250px;
+
+    }
+
+}
+
+@media (max-width:640px) {
+
+    .home-page .site-header {
+
+        height: 62px;
+
+    }
+
+    .home-page .brand-mark {
+
+        font-size: 30px;
+
+    }
+
+    .home-page .brand-name {
+
+        font-size: 15px;
+
+    }
+
+    .home-page .menu-toggle {
+
+        display: block;
+
+    }
+
+    .home-page .main-nav {
+
+        display: none;
+
+        position: absolute;
+
+        top: 62px;
+
+        left: 0;
+
+        right: 0;
+
+        background: #f3eee8;
+
+        padding: 16px 6%;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 0;
+
+        box-shadow: 0 8px 15px rgba(0,0,0,.08);
+
+    }
+
+    .home-page .main-nav.open {
+
+        display: flex;
+
+    }
+
+    .home-page .main-nav a {
+
+        padding: 10px 0;
+
+    }
+
+    .home-page .hero {
+
+        height: 360px;
+
+        min-height: 360px;
+
+    }
+
+    .home-page .hero-background {
+
+        object-position: 58% center;
+
+    }
+
+    .home-page .hero:after {
+
+        background: linear-gradient(90deg,rgba(244,235,222,.82),rgba(244,235,222,.4) 72%,rgba(244,235,222,.12));
+
+    }
+
+    .home-page .hero-copy {
+
+        left: 7%;
+
+        right: 5%;
+
+        max-width: 340px;
+
+    }
+
+    .home-page .hero h1 {
+
+        font-size: 43px;
+
+    }
+
+    .home-page .hero .intro {
+
+        font-size: 12px;
+
+    }
+
+    .desktop-break {
+
+        display: none;
+
+    }
+
+    .manifesto-home {
+
+        grid-template-columns: 1fr;
+
+        gap: 17px;
+
+        padding: 22px 6%;
+
+    }
+
+    .manifesto-photo {
+
+        height: 190px;
+
+    }
+
+    .manifesto-copy h2 {
+
+        font-size: 30px;
+
+    }
+
+    .universes-home {
+
+        padding: 20px 5%;
+
+    }
+
+    .home-page .section-heading h2 {
+
+        font-size: 26px;
+
+    }
+
+    .universe-home-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+
+    }
+
+    .universe-home-card {
+
+        height: 140px;
+
+    }
+
+    .portfolio-home {
+
+        padding: 22px 5%;
+
+    }
+
+    .portfolio-head {
+
+        grid-template-columns: 1fr;
+
+        gap: 8px;
+
+        margin: 0 0 14px;
+
+    }
+
+    .portfolio-head h2 {
+
+        font-size: 27px;
+
+    }
+
+    .portfolio-head>p {
+
+        border-left: 0;
+
+        border-top: 1px solid #a68c77;
+
+        padding: 10px 0 0;
+
+    }
+
+    .portfolio-strip {
+
+        grid-template-columns: repeat(5, minmax(135px,1fr));
+
+        overflow-x: auto;
+
+        height: 145px;
+
+    }
+
+    .about-home {
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+
+    }
+
+    .about-home-image {
+
+        height: 260px;
+
+    }
+
+    .about-home-copy {
+
+        padding: 24px 6% 30px;
+
+    }
+
+    .about-home-copy h2 {
+
+        font-size: 30px;
+
+    }
+
+    .closing-home {
+
+        min-height: 220px;
+
+        padding: 28px 6%;
+
+    }
+
+    .closing-home>img {
+
+        right: -35px;
+
+        opacity: .35;
+
+    }
+
+    .closing-home>div {
+
+        max-width: 90%;
+
+    }
+
+    .closing-home h2 {
+
+        font-size: 30px;
+
+    }
+
+    .home-page .site-footer {
+
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+
+        padding: 25px 6%;
+
+    }
+
+    .home-page .footer-links {
+
+        justify-content: flex-start;
+
+    }
+
+    .developer-credit {
+
+        display: block;
+
+        margin: 5px 0 0;
+
+    }
+
+}
+
+/* LOGÓTIPO ORIGINAL + AJUSTES RESPONSIVOS */
+
+.brand {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    flex: 0 0 auto;
+
+    letter-spacing: 0;
+
+}
+
+.brand-logo {
+
+    display: block;
+
+    width: clamp(150px,18vw,220px);
+
+    height: auto;
+
+    max-height: 58px;
+
+    object-fit: contain;
+
+    object-position: left center;
+
+}
+
+.home-page .brand {
+
+    display: flex;
+
+    flex-direction: row;
+
+    gap: 0;
+
+}
+
+.home-page .brand-logo {
+
+    width: clamp(155px,18vw,215px);
+
+    max-height: 48px;
+
+}
+
+.site-header {
+
+    gap: clamp(12px,2vw,28px);
+
+}
+
+.main-nav {
+
+    flex: 1;
+
+    justify-content: center;
+
+    min-width: 0;
+
+}
+
+.header-social {
+
+    flex: 0 0 auto;
+
+    align-items: center;
+
+}
+
+.menu-toggle {
+
+    cursor: pointer;
+
+    line-height: 1;
+
+    padding: 8px;
+
+}
+
+/* Evita que conteúdos largos provoquem scroll horizontal */
+
+html,body {
+
+    max-width: 100%;
+
+    overflow-x: hidden;
+
+}
+
+main {
+
+    width: 100%;
+
+    min-width: 0;
+
+}
+
+section,header,footer {
+
+    min-width: 0;
+
+}
+
+img {
+
+    max-width: 100%;
+
+}
+
+button,a,input,select,textarea {
+
+    touch-action: manipulation;
+
+}
+
+.contact-form input,.contact-form select,.contact-form textarea {
+
+    min-height: 44px;
+
+}
+
+.contact-form button,.button-link,.hero-button,.center-button {
+
+    min-height: 44px;
+
+}
+
+/* Tablets e portáteis compactos */
+
+@media (max-width:900px) {
+
+    .site-header,.home-page .site-header {
+
+        height: 72px;
+
+        padding: 0 5%;
+
+        gap: 16px;
+
+    }
+
+    .brand-logo,.home-page .brand-logo {
+
+        width: clamp(145px,22vw,190px);
+
+        max-height: 46px;
+
+    }
+
+    .menu-toggle,.home-page .menu-toggle {
+
+        display: block;
+
+        margin-left: auto;
+
+    }
+
+    .header-social {
+
+        display: flex;
+
+        gap: 12px;
+
+    }
+
+    .main-nav,.home-page .main-nav {
+
+        display: none;
+
+        position: absolute;
+
+        top: 100%;
+
+        left: 0;
+
+        right: 0;
+
+        background: #f3eee8;
+
+        padding: 18px 6% 22px;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        justify-content: flex-start;
+
+        gap: 0;
+
+        box-shadow: 0 8px 18px rgba(35,25,17,.08);
+
+        z-index: 20;
+
+    }
+
+    .main-nav.open,.home-page .main-nav.open {
+
+        display: flex;
+
+    }
+
+    .main-nav a,.home-page .main-nav a {
+
+        width: 100%;
+
+        padding: 12px 0;
+
+        font-size: 13px;
+
+    }
+
+    .home-page .hero {
+
+        height: clamp(300px,42vw,420px);
+
+        min-height: 0;
+
+    }
+
+    .hero {
+
+        min-height: 0;
+
+    }
+
+    .section-wrap {
+
+        padding: 76px 7%;
+
+    }
+
+    .universe-grid {
+
+        gap: 24px;
+
+    }
+
+    .card-image {
+
+        height: clamp(250px,36vw,360px);
+
+    }
+
+    .contact-layout {
+
+        gap: 7%;
+
+    }
+
+    .site-footer,.home-page .site-footer {
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 20px;
+
+    }
+
+    .footer-links {
+
+        grid-column: 1/-1;
+
+        justify-content: flex-start;
+
+    }
+
+    .site-footer small {
+
+        grid-column: 1/-1;
+
+    }
+
+}
+
+/* Telemóveis */
+
+@media (max-width:600px) {
+
+    .site-header,.home-page .site-header {
+
+        height: 66px;
+
+        padding: 0 5%;
+
+        gap: 10px;
+
+    }
+
+    .brand-logo,.home-page .brand-logo {
+
+        width: clamp(138px,43vw,175px);
+
+        max-height: 42px;
+
+    }
+
+    .header-social {
+
+        gap: 10px;
+
+        font-size: 16px;
+
+    }
+
+    .menu-toggle,.home-page .menu-toggle {
+
+        font-size: 23px;
+
+        padding: 7px;
+
+    }
+
+    .main-nav,.home-page .main-nav {
+
+        top: 66px;
+
+    }
+
+    .home-page .hero {
+
+        height: 390px;
+
+        min-height: 390px;
+
+    }
+
+    .home-page .hero-copy {
+
+        left: 6%;
+
+        right: 6%;
+
+        max-width: 90%;
+
+    }
+
+    .home-page .hero h1 {
+
+        font-size: clamp(39px,10vw,50px);
+
+    }
+
+    .home-page .hero .intro {
+
+        font-size: 13px;
+
+        max-width: 310px;
+
+    }
+
+    .manifesto-home {
+
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+
+        padding: 22px 6%;
+
+    }
+
+    .manifesto-photo {
+
+        height: clamp(170px,55vw,230px);
+
+    }
+
+    .universe-home-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .universe-home-card {
+
+        height: auto;
+
+        min-height: 138px;
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+    .universe-card-copy {
+
+        padding: 12px;
+
+    }
+
+    .universe-card-copy strong {
+
+        font-size: clamp(17px,5vw,21px);
+
+    }
+
+    .universe-card-copy>span:not(.outline-link) {
+
+        font-size: 11px;
+
+    }
+
+    .outline-link {
+
+        font-size: 9px;
+
+        max-width: 100%;
+
+        flex-wrap: wrap;
+
+    }
+
+    .portfolio-head {
+
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+
+        margin: 0 0 16px;
+
+    }
+
+    .portfolio-head>p {
+
+        border-left: 0;
+
+        border-top: 1px solid #a68c77;
+
+        padding: 10px 0 0;
+
+    }
+
+    .portfolio-strip {
+
+        grid-template-columns: repeat(5,minmax(150px,1fr));
+
+        overflow-x: auto;
+
+        height: 150px;
+
+    }
+
+    .about-home {
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+
+    }
+
+    .about-home-image {
+
+        height: clamp(230px,75vw,330px);
+
+    }
+
+    .about-home-copy {
+
+        padding: 25px 6% 30px;
+
+    }
+
+    .closing-home {
+
+        min-height: 220px;
+
+        padding: 30px 6%;
+
+    }
+
+    .closing-home>img {
+
+        opacity: .22;
+
+        right: -60px;
+
+    }
+
+    .closing-home>div {
+
+        max-width: 100%;
+
+    }
+
+    .home-page .site-footer,.site-footer {
+
+        grid-template-columns: 1fr;
+
+        padding: 34px 6% 22px;
+
+        gap: 15px;
+
+    }
+
+    .site-footer>p,.footer-links,.site-footer small {
+
+        grid-column: 1;
+
+    }
+
+    .footer-links {
+
+        justify-content: flex-start;
+
+        gap: 12px 18px;
+
+    }
+
+    .section-wrap {
+
+        padding: 58px 6%;
+
+    }
+
+    .page-hero {
+
+        padding-top: 58px;
+
+        padding-bottom: 38px;
+
+    }
+
+    .page-hero h1 {
+
+        font-size: clamp(42px,11vw,58px);
+
+    }
+
+    .page-hero .intro {
+
+        font-size: 14px;
+
+    }
+
+    .manifesto-grid,.universe-grid,.about,.contact-layout {
+
+        grid-template-columns: 1fr;
+
+        gap: 28px;
+
+    }
+
+    .manifesto h2,.section-heading h2,.portfolio h2,.about h2 {
+
+        font-size: clamp(36px,9vw,48px);
+
+    }
+
+    .card-image {
+
+        height: clamp(230px,72vw,360px);
+
+    }
+
+    .universe-grid {
+
+        gap: 38px;
+
+    }
+
+    .universe-card h3 {
+
+        font-size: clamp(31px,8vw,42px);
+
+    }
+
+    .portfolio-grid {
+
+        grid-template-columns: repeat(2,minmax(0,1fr));
+
+        grid-auto-rows: clamp(130px,42vw,190px);
+
+        gap: 8px;
+
+    }
+
+    .portfolio-item.tall {
+
+        grid-row: span 2;
+
+    }
+
+    .portfolio-item.wide {
+
+        grid-column: span 2;
+
+    }
+
+    .about-image {
+
+        height: clamp(260px,82vw,390px);
+
+    }
+
+    .closing {
+
+        padding: 68px 7%;
+
+    }
+
+    .closing h2 {
+
+        font-size: clamp(38px,10vw,52px);
+
+    }
+
+    .contact-layout {
+
+        gap: 30px;
+
+    }
+
+    .contact-details {
+
+        overflow-wrap: anywhere;
+
+    }
+
+    .contact-form {
+
+        gap: 16px;
+
+    }
+
+    .contact-form label {
+
+        font-size: 10px;
+
+    }
+
+    .contact-form small {
+
+        line-height: 1.5;
+
+    }
+
+}
+
+/* Telemóveis muito estreitos */
+
+@media (max-width:360px) {
+
+    .brand-logo,.home-page .brand-logo {
+
+        width: 130px;
+
+    }
+
+    .header-social {
+
+        gap: 7px;
+
+        font-size: 14px;
+
+    }
+
+    .home-page .hero h1 {
+
+        font-size: 38px;
+
+    }
+
+    .universe-home-card {
+
+        grid-template-columns: .9fr 1.1fr;
+
+    }
+
+    .outline-link {
+
+        font-size: 8px;
+
+        padding: 7px;
+
+    }
+
+}
+
+/* ÍCONES SOCIAIS — Instagram, LinkedIn e WhatsApp */
+
+.header-social,.footer-social {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+.header-social a,.footer-social a {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 25px;
+
+    height: 25px;
+
+    color: var(--text,#33251d);
+
+    text-decoration: none;
+
+    transition: opacity .2s ease,transform .2s ease;
+
+}
+
+.header-social a:hover,.footer-social a:hover {
+
+    opacity: .68;
+
+    transform: translateY(-2px);
+
+}
+
+.header-social svg,.footer-social svg {
+
+    display: block;
+
+    width: 21px;
+
+    height: 21px;
+
+}
+
+.footer-social {
+
+    gap: 13px;
+
+    margin: 12px 0;
+
+}
+
+.footer-social a {
+
+    width: 28px;
+
+    height: 28px;
+
+}
+
+.footer-social svg {
+
+    width: 20px;
+
+    height: 20px;
+
+}
+
+@media (max-width:600px) {
+
+    .header-social {
+
+        gap: 9px;
+
+    }
+
+    .header-social a {
+
+        width: 27px;
+
+        height: 27px;
+
+    }
+
+    .header-social svg {
+
+        width: 20px;
+
+        height: 20px;
+
+    }
+
+    .footer-social {
+
+        margin: 8px 0;
+
+    }
+
+}
+
+/* IDENTIDADE VISUAL — CONTEMPORARY EDITORIAL + SENSIBILIDADE ORGÂNICA
+   Aplicação cromática de trabalho: neutros quentes, castanho, terracota e oliva.
+   Os códigos são aproximações visuais, não uma paleta final oficialmente fechada. */
+
+:root {
+
+    --tp-paper: #f2eee7;
+
+    --tp-ivory: #f7f3ed;
+
+    --tp-stone: #e6ded3;
+
+    --tp-greige: #d9cec1;
+
+    --tp-taupe: #b9a795;
+
+    --tp-brown: #72513b;
+
+    --tp-cocoa: #4b3528;
+
+    --tp-terracotta: #a9654d;
+
+    --tp-olive: #73765a;
+
+    --tp-ink: #2d241e;
+
+    --tp-muted: #65584d;
+
+}
+
+/* Fundo com profundidade: papel quente, grão subtil e manchas orgânicas suaves */
+
+body {
+
+    background-color: var(--tp-paper);
+
+    color: var(--tp-ink);
+
+    background-image: radial-gradient(ellipse at 8% 12%,rgba(169,101,77,.075) 0,rgba(169,101,77,0) 28%),
+    radial-gradient(ellipse at 92% 38%,rgba(115,118,90,.065) 0,rgba(115,118,90,0) 26%),
+    radial-gradient(ellipse at 48% 88%,rgba(114,81,59,.055) 0,rgba(114,81,59,0) 32%),
+    repeating-linear-gradient(0deg,rgba(91,70,53,.012) 0,rgba(91,70,53,.012) 1px,transparent 1px,transparent 4px);
+
+}
+
+body:after {
+
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 30;
+
+    opacity: .12;
+
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+
+    mix-blend-mode: multiply;
+
+}
+
+h1,h2,h3,.universe-card-copy strong,.home-page .universe-card-copy strong,
+.page-hero h1,.hero h1,.manifesto h2,.closing h2 {
+
+    font-family: "Melodrama","DM Serif Display",Georgia,serif;
+
+    font-weight: 400;
+
+}
+
+p,li,a,button,input,select,textarea,label,small {
+
+    font-family: Manrope,Arial,sans-serif;
+
+}
+
+.site-header,.home-page .site-header {
+
+    background: rgba(242,238,231,.94);
+
+    backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid rgba(75,53,40,.14);
+
+}
+
+.home-page {
+
+    background-color: var(--tp-paper);
+
+}
+
+.home-page .site-header {
+
+    background: rgba(242,238,231,.94);
+
+}
+
+.home-page .hero:after {
+
+    background: linear-gradient(90deg,rgba(242,234,222,.83) 0%,rgba(242,234,222,.43) 39%,rgba(242,234,222,.04) 74%);
+
+}
+
+.home-page .manifesto-home,
+.home-page .universes-home,
+.home-page .portfolio-home,
+.home-page .about-home,
+.home-page .site-footer {
+
+    background-color: var(--tp-paper);
+
+    background-image: radial-gradient(ellipse at 3% 15%,rgba(169,101,77,.075),transparent 34%),
+    repeating-linear-gradient(135deg,rgba(114,81,59,.018) 0,rgba(114,81,59,.018) 1px,transparent 1px,transparent 8px);
+
+}
+
+.home-page .universes-home {
+
+    background-image: radial-gradient(ellipse at 88% 50%,rgba(115,118,90,.08),transparent 32%);
+
+}
+
+.home-page .universe-home-card {
+
+    background: linear-gradient(120deg,#e9dfd4,#ded2c4);
+
+    border: 1px solid rgba(114,81,59,.13);
+
+    border-radius: 2px;
+
+}
+
+.home-page .portfolio-home {
+
+    background-color: #e9e1d7;
+
+    background-image: radial-gradient(ellipse at 92% 10%,rgba(115,118,90,.09),transparent 30%),
+    repeating-linear-gradient(0deg,rgba(75,53,40,.018) 0,rgba(75,53,40,.018) 1px,transparent 1px,transparent 5px);
+
+}
+
+.home-page .closing-home {
+
+    margin-left: clamp(12px, 2vw, 26px);
+    margin-right: clamp(12px, 2vw, 26px);
+    width: auto;
+    background-color: var(--tp-brown);
+
+    background-image: radial-gradient(ellipse at 90% 15%,rgba(169,101,77,.34),transparent 38%),
+    radial-gradient(ellipse at 5% 100%,rgba(115,118,90,.2),transparent 35%);
+
+}
+
+.manifesto,.portfolio {
+
+    background-color: #e8e0d6;
+
+    background-image: radial-gradient(ellipse at 4% 12%,rgba(169,101,77,.08),transparent 34%),
+    radial-gradient(ellipse at 96% 86%,rgba(115,118,90,.075),transparent 30%),
+    repeating-linear-gradient(135deg,rgba(75,53,40,.018) 0,rgba(75,53,40,.018) 1px,transparent 1px,transparent 7px);
+
+}
+
+.section-wrap:not(.manifesto):not(.portfolio) {
+
+    background-image: radial-gradient(ellipse at 96% 4%,rgba(169,101,77,.045),transparent 28%);
+
+}
+
+.page-hero {
+
+    background-image: radial-gradient(ellipse at 85% 12%,rgba(115,118,90,.09),transparent 34%),
+    radial-gradient(ellipse at 5% 80%,rgba(169,101,77,.07),transparent 30%);
+
+}
+
+.universe-home-card:nth-child(2) {
+
+    background: linear-gradient(125deg,#e4dfd1,#e8d8ca);
+
+}
+
+.card-image,.portfolio-item,.about-image,.manifesto-photo {
+
+    background-color: var(--tp-stone);
+
+}
+
+.card-image,.portfolio-item,.about-image,.manifesto-photo {
+
+    position: relative;
+
+}
+
+.card-image:after,.portfolio-item:after,.about-image:after,.manifesto-photo:after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    border: 1px solid rgba(75,53,40,.10);
+
+}
+
+.eyebrow,.home-page .eyebrow,.card-meta {
+
+    color: var(--tp-brown);
+
+}
+
+.text-link,.outline-link,.nav-contact {
+
+    border-color: rgba(114,81,59,.6);
+
+}
+
+.hero-button,.center-button,.form-button {
+
+    background: var(--tp-brown);
+
+}
+
+.hero-button:hover,.center-button:hover,.form-button:hover {
+
+    background: var(--tp-cocoa);
+
+}
+
+.home-page .hero h1 em,.hero h1 em,h2 em,h3 em {
+
+    color: var(--tp-terracotta);
+
+}
+
+.closing {
+
+    background-color: var(--tp-brown);
+
+    background-image: radial-gradient(ellipse at 90% 0%,rgba(169,101,77,.28),transparent 40%),
+    radial-gradient(ellipse at 0% 100%,rgba(115,118,90,.22),transparent 38%);
+
+}
+
+.closing .eyebrow {
+
+    color: #e4c6b5;
+
+}
+
+.site-footer {
+
+    background-color: var(--tp-paper);
+
+    background-image: linear-gradient(110deg,rgba(169,101,77,.045),transparent 45%,rgba(115,118,90,.045));
+
+}
+
+.contact-form input,.contact-form select,.contact-form textarea {
+
+    border-bottom-color: rgba(114,81,59,.35);
+
+}
+
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus {
+
+    border-color: var(--tp-terracotta);
+
+}
+
+@media (max-width:640px) {
+
+    body:after {
+
+        opacity: .08;
+
+    }
+
+    .home-page .manifesto-home,.home-page .universes-home,
+  .home-page .portfolio-home,.home-page .about-home {
+
+        background-size: auto;
+
+    }
+
+}
+
+/* ESTILOS DO LOGÓTIPO: apresentação do ficheiro gráfico original sem texto duplicado. */
+
+.brand-logo {
+
+    display: block;
+
+    max-width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+}
+
+/* LOGÓTIPO: utilizar exclusivamente o ficheiro gráfico original.
+   Não acrescentar uma segunda linha "Fotografia" via HTML ou CSS. */
+
+.brand {
+
+    display: flex;
+
+    flex-direction: row;
+
+    align-items: center;
+
+    line-height: 1;
+
+    letter-spacing: 0;
+
+}
+
+.brand-logo {
+
+    display: block;
+
+    width: clamp(150px, 18vw, 220px);
+
+    height: auto;
+
+    max-height: 58px;
+
+    object-fit: contain;
+
+}
+
+.brand::before,
+.brand::after {
+
+    content: none !important;
+
+}
+
+
+/* FOTOGRAFIAS REAIS DA PÁGINA INICIAL
+   A imagem do casal é usada na capa; o retrato de Tayane na secção Sobre Mim. */
+.home-page .hero-background {
+    object-position: center 54%;
+}
+
+.home-page .about-home-image img {
+    object-position: center 28%;
+}
+
+
+/* FOTOGRAFIAS — ACABAMENTO CONTEMPORÂNEO
+   Cantos arredondados e recorte limpo nas imagens editoriais do site.
+   O logótipo e os ícones permanecem sem arredondamento. */
+.hero-image,
+.card-image,
+.portfolio-item,
+.about-image,
+.manifesto-photo,
+.about-home-image,
+.closing-home {
+    overflow: hidden;
+    border-radius: 18px;
+    isolation: isolate;
+}
+
+.hero-image img,
+.card-image img,
+.portfolio-item img,
+.about-image img,
+.manifesto-photo img,
+.about-home-image img,
+.closing-home > img {
+    border-radius: inherit;
+}
+
+.card-image:after,
+.portfolio-item:after,
+.about-image:after,
+.manifesto-photo:after {
+    border-radius: inherit;
+}
+
+/* Retrato de Tayane na página Sobre: enquadramento vertical e elegante. */
+.about-image {
+    height: 560px;
+    box-shadow: 0 16px 38px rgba(67, 48, 36, .10);
+}
+
+.about-image img {
+    object-position: center 28%;
+}
+
+@media (max-width: 760px) {
+    .hero-image,
+    .card-image,
+    .portfolio-item,
+    .about-image,
+    .manifesto-photo,
+    .about-home-image,
+    .closing-home {
+        border-radius: 14px;
+    }
+}
+
+
+/*
+ * CABEÇALHO EM FORMATO DE PÍLULA
+ * Inspirado na referência enviada: barra flutuante, arredondada,
+ * com margens laterais, contorno discreto e sombra suave.
+ * O mesmo tratamento é aplicado a todas as páginas.
+ */
+.site-header,
+.home-page .site-header {
+    width: calc(100% - 48px);
+    max-width: 1480px;
+    min-height: 84px;
+    height: auto;
+    margin: 18px auto 0;
+    padding: 12px clamp(22px, 4.2vw, 64px);
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(16px, 2.4vw, 36px);
+    border: 1px solid rgba(91, 72, 56, 0.18);
+    border-radius: 999px;
+    background: rgba(242, 237, 229, 0.94);
+    box-shadow: 0 8px 26px rgba(58, 43, 30, 0.055);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 12px;
+    z-index: 100;
+}
+
+/* Mantém o logótipo proporcional dentro da barra arredondada. */
+.site-header .brand-logo,
+.home-page .site-header .brand-logo {
+    display: block;
+    width: clamp(150px, 16vw, 205px);
+    max-height: 54px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Espaçamento equilibrado entre os links de navegação. */
+.site-header .main-nav,
+.home-page .site-header .main-nav {
+    align-items: center;
+    gap: clamp(16px, 2.2vw, 32px);
+}
+
+/* Ícones sociais alinhados com o centro vertical da barra. */
+.site-header .header-social,
+.home-page .site-header .header-social {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Em tablets, conserva a forma de pílula e abre o menu abaixo dela. */
+@media (max-width: 900px) {
+    .site-header,
+    .home-page .site-header {
+        width: calc(100% - 32px);
+        min-height: 72px;
+        margin-top: 12px;
+        padding: 10px 24px;
+        border-radius: 999px;
+        gap: 14px;
+    }
+
+    .site-header .main-nav,
+    .home-page .site-header .main-nav {
+        top: calc(100% + 10px);
+        left: 0;
+        right: 0;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 16px 26px 20px;
+        border: 1px solid rgba(91, 72, 56, 0.15);
+        border-radius: 24px;
+        background: rgba(242, 237, 229, 0.98);
+        box-shadow: 0 12px 28px rgba(58, 43, 30, 0.10);
+    }
+}
+
+/* Em telemóveis, a barra fica compacta sem perder os cantos redondos. */
+@media (max-width: 600px) {
+    .site-header,
+    .home-page .site-header {
+        width: calc(100% - 24px);
+        min-height: 64px;
+        margin-top: 10px;
+        padding: 8px 17px;
+        border-radius: 999px;
+        gap: 9px;
+    }
+
+    .site-header .brand-logo,
+    .home-page .site-header .brand-logo {
+        width: clamp(125px, 39vw, 160px);
+        max-height: 42px;
+    }
+
+    .site-header .header-social,
+    .home-page .site-header .header-social {
+        gap: 7px;
+    }
+
+    .site-header .menu-toggle,
+    .home-page .site-header .menu-toggle {
+        font-size: 23px;
+        padding: 4px;
+    }
+}
+
+/* Ecrãs muito estreitos: reduz margens para preservar espaço útil. */
+@media (max-width: 360px) {
+    .site-header,
+    .home-page .site-header {
+        width: calc(100% - 16px);
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+}
+
+
+/* ==========================================================================
+   DIREÇÃO VISUAL — CONTEMPORÂNEA, ORGÂNICA E COM MAIS VIDA
+   Paleta: papel quente, castanho, terracota e oliva.
+   A fotografia continua a ser o elemento principal da comunicação.
+   ========================================================================== */
+
+/* Fundo editorial com variações suaves de tom e textura. */
+body {
+    background-color: var(--tp-paper);
+    color: var(--tp-ink);
+    background-image:
+        radial-gradient(ellipse at 4% 18%, rgba(169, 101, 77, .10), transparent 30%),
+        radial-gradient(ellipse at 96% 52%, rgba(115, 118, 90, .10), transparent 28%),
+        radial-gradient(ellipse at 48% 96%, rgba(114, 81, 59, .07), transparent 32%),
+        repeating-linear-gradient(
+            0deg,
+            rgba(91, 70, 53, .012) 0,
+            rgba(91, 70, 53, .012) 1px,
+            transparent 1px,
+            transparent 5px
+        );
+}
+
+/* Barra de navegação: leve, flutuante e integrada no fundo. */
+.site-header,
+.home-page .site-header {
+    width: calc(100% - 56px);
+    max-width: 1500px;
+    min-height: 82px;
+    height: auto;
+    margin: 16px auto 0;
+    padding: 10px clamp(22px, 4vw, 58px);
+    border: 1px solid rgba(91, 72, 56, .17);
+    border-radius: 999px;
+    background: rgba(248, 244, 237, .92);
+    box-shadow: 0 10px 32px rgba(58, 43, 30, .07);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    position: sticky;
+    top: 10px;
+    z-index: 100;
+    transition: box-shadow .25s ease, background .25s ease;
+}
+
+.site-header .brand-logo,
+.home-page .site-header .brand-logo {
+    width: clamp(150px, 17vw, 205px);
+    max-height: 56px;
+    object-fit: contain;
+}
+
+.site-header .main-nav,
+.home-page .site-header .main-nav {
+    gap: clamp(15px, 2.1vw, 30px);
+    font-size: 12px;
+    color: var(--tp-cocoa);
+}
+
+.site-header .main-nav a,
+.home-page .site-header .main-nav a {
+    position: relative;
+    padding: 10px 0;
+    transition: color .2s ease;
+}
+
+.site-header .main-nav a:hover,
+.home-page .site-header .main-nav a:hover {
+    color: var(--tp-terracotta);
+    opacity: 1;
+}
+
+.site-header .main-nav a.active::after,
+.home-page .site-header .main-nav a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 1px;
+    height: 2px;
+    border-radius: 5px;
+    background: var(--tp-terracotta);
+}
+
+.site-header .header-social a,
+.home-page .site-header .header-social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    color: var(--tp-cocoa);
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.site-header .header-social a:hover,
+.home-page .site-header .header-social a:hover {
+    background: var(--tp-stone);
+    color: var(--tp-terracotta);
+    transform: translateY(-2px);
+}
+
+/* Capa: fotografia em grande escala, com contraste e texto bem legível. */
+.home-page .hero {
+    width: calc(100% - 56px);
+    max-width: 1500px;
+    min-height: clamp(500px, 59vw, 690px);
+    height: min(72vh, 690px);
+    margin: 16px auto 34px;
+    padding: 0;
+    border-radius: 30px;
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--tp-cocoa);
+    box-shadow: 0 18px 48px rgba(58, 43, 30, .13);
+}
+
+.home-page .hero-background {
+    object-position: center 52%;
+    transform: scale(1.015);
+    transition: transform 1.2s ease;
+}
+
+.home-page .hero:hover .hero-background {
+    transform: scale(1.045);
+}
+
+.home-page .hero::after {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(40, 29, 22, .76) 0%,
+            rgba(55, 39, 28, .58) 34%,
+            rgba(55, 39, 28, .18) 64%,
+            rgba(55, 39, 28, .02) 100%
+        ),
+        linear-gradient(0deg, rgba(38, 27, 20, .18), transparent 42%);
+}
+
+.home-page .hero-copy {
+    left: clamp(34px, 7.5%, 112px);
+    top: 50%;
+    max-width: 560px;
+    padding: 28px 30px 32px 0;
+}
+
+.home-page .hero-copy::before {
+    content: "PESSOAS  ·  MOMENTOS  ·  MARCAS  ·  NEGÓCIOS";
+    display: block;
+    margin-bottom: 20px;
+    color: #e7c2a9;
+    font-family: "Manrope", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .24em;
+}
+
+.home-page .hero h1 {
+    max-width: 570px;
+    color: #fff8f0;
+    font-family: "Melodrama", Georgia, serif;
+    font-size: clamp(54px, 6vw, 82px);
+    line-height: .98;
+    letter-spacing: -.035em;
+    text-shadow: 0 3px 22px rgba(25, 17, 12, .16);
+}
+
+.home-page .hero .intro {
+    max-width: 390px;
+    margin: 22px 0 28px;
+    color: rgba(255, 248, 240, .94);
+    font-size: clamp(14px, 1.2vw, 16px);
+    line-height: 1.65;
+}
+
+.home-page .hero-button {
+    min-height: 48px;
+    padding: 13px 22px;
+    border: 1px solid rgba(255, 248, 240, .28);
+    border-radius: 999px;
+    background: var(--tp-terracotta);
+    color: #fffaf5;
+    font-family: "Manrope", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 8px 22px rgba(31, 20, 13, .18);
+    transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.home-page .hero-button:hover {
+    background: var(--tp-cocoa);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(31, 20, 13, .24);
+}
+
+/* Secção de manifesto: superfície clara com fotografia mais presente. */
+.home-page .manifesto-home {
+    position: relative;
+    gap: clamp(28px, 5.5vw, 82px);
+    padding: clamp(48px, 6vw, 82px) clamp(28px, 6vw, 88px);
+    margin: 0 auto 22px;
+    background: rgba(248, 244, 237, .78);
+    border-top: 1px solid rgba(91, 72, 56, .08);
+    border-bottom: 1px solid rgba(91, 72, 56, .08);
+}
+
+.home-page .manifesto-photo {
+    height: clamp(250px, 28vw, 390px);
+    border-radius: 26px;
+    overflow: hidden;
+    box-shadow: 0 16px 38px rgba(58, 43, 30, .12);
+}
+
+.home-page .manifesto-photo img {
+    transition: transform .8s ease;
+}
+
+.home-page .manifesto-photo:hover img {
+    transform: scale(1.04);
+}
+
+.home-page .manifesto-copy {
+    max-width: 600px;
+}
+
+.home-page .manifesto-copy h2,
+.home-page .about-home-copy h2 {
+    font-family: "Melodrama", Georgia, serif;
+    font-size: clamp(34px, 3.4vw, 48px);
+    line-height: 1.08;
+}
+
+.home-page .manifesto-copy .short-rule {
+    width: 54px;
+    height: 3px;
+    border: 0;
+    border-radius: 5px;
+    background: var(--tp-terracotta);
+    margin: 22px 0;
+}
+
+.home-page .manifesto-copy p:not(.eyebrow) {
+    max-width: 560px;
+    color: var(--tp-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Dois universos: blocos com cor subtil e cantos orgânicos. */
+.home-page .universes-home {
+    padding: clamp(48px, 6vw, 76px) clamp(24px, 4vw, 58px);
+    background: transparent;
+}
+
+.home-page .section-heading {
+    margin-bottom: 30px;
+}
+
+.home-page .section-heading .eyebrow,
+.home-page .eyebrow {
+    color: var(--tp-terracotta);
+}
+
+.home-page .section-heading h2 {
+    font-family: "Melodrama", Georgia, serif;
+    font-size: clamp(34px, 3.5vw, 48px);
+}
+
+.home-page .universe-home-grid {
+    gap: 22px;
+}
+
+.home-page .universe-home-card {
+    min-height: 220px;
+    height: auto;
+    grid-template-columns: 1.02fr .98fr;
+    border: 1px solid rgba(91, 72, 56, .10);
+    border-radius: 24px;
+    box-shadow: 0 12px 30px rgba(58, 43, 30, .08);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.home-page .universe-home-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 38px rgba(58, 43, 30, .13);
+}
+
+.home-page .universe-home-card:first-child {
+    background: #e8ddd1;
+}
+
+.home-page .universe-home-card:last-child {
+    background: #e3e3d7;
+}
+
+.home-page .universe-home-card > img {
+    min-height: 220px;
+    object-fit: cover;
+}
+
+.home-page .universe-card-copy {
+    padding: clamp(18px, 2.5vw, 34px);
+}
+
+.home-page .universe-card-copy strong {
+    color: var(--tp-cocoa);
+    font-family: "Melodrama", Georgia, serif;
+    font-size: clamp(22px, 2vw, 30px);
+}
+
+.home-page .universe-card-copy > span:not(.outline-link) {
+    color: var(--tp-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.home-page .outline-link {
+    padding: 9px 13px;
+    border-radius: 999px;
+    border-color: rgba(75, 53, 40, .45);
+    color: var(--tp-cocoa);
+    font-size: 10px;
+    transition: background .2s ease, color .2s ease;
+}
+
+.home-page .outline-link:hover {
+    background: var(--tp-cocoa);
+    color: #fff8f0;
+}
+
+/* Portefólio: uma faixa mais rica em contraste, mantendo as fotos em destaque. */
+.home-page .portfolio-home,
+.home-page .portfolio {
+    background: linear-gradient(135deg, #e8ded3 0%, #eee8df 55%, #e2e2d7 100%);
+}
+
+/* Galeria e retratos: acabamento consistente e contemporâneo. */
+.home-page .portfolio-grid img,
+.home-page .portfolio-item img,
+.home-page .about-home-image img,
+.manifesto-photo img,
+.universe-home-card img {
+    border-radius: inherit;
+}
+
+.home-page .about-home {
+    background: rgba(248, 244, 237, .86);
+    border-top: 1px solid rgba(91, 72, 56, .08);
+    border-bottom: 1px solid rgba(91, 72, 56, .08);
+}
+
+.home-page .about-home-image {
+    overflow: hidden;
+    border-radius: 26px;
+    box-shadow: 0 16px 38px rgba(58, 43, 30, .12);
+}
+
+.home-page .about-home-copy {
+    padding: clamp(24px, 4vw, 58px);
+}
+
+.home-page .about-home-copy h2 {
+    color: var(--tp-cocoa);
+}
+
+.home-page .about-home-copy p {
+    color: var(--tp-muted);
+    line-height: 1.75;
+}
+
+/* Botões e links de ação com uma linguagem visual única. */
+.home-page .text-link,
+.home-page .outline-link {
+    transition: all .2s ease;
+}
+
+/* Responsividade: hero, navegação e cartões adaptam-se sem perder a identidade. */
+@media (max-width: 900px) {
+    .site-header,
+    .home-page .site-header {
+        width: calc(100% - 32px);
+        min-height: 74px;
+        margin-top: 12px;
+        padding: 9px 24px;
+        border-radius: 999px;
+    }
+
+    .home-page .hero {
+        width: calc(100% - 32px);
+        min-height: 540px;
+        height: 66vh;
+        margin-top: 14px;
+        border-radius: 26px;
+    }
+
+    .home-page .hero-copy {
+        left: 6%;
+        max-width: 500px;
+    }
+
+    .home-page .manifesto-home {
+        grid-template-columns: 1fr 1fr;
+        padding: 54px 5%;
+    }
+
+    .home-page .universe-home-card {
+        grid-template-columns: 1fr;
+    }
+
+    .home-page .universe-home-card > img {
+        height: 190px;
+        min-height: 190px;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-header,
+    .home-page .site-header {
+        width: calc(100% - 22px);
+        min-height: 66px;
+        margin-top: 10px;
+        padding: 8px 16px;
+        border-radius: 999px;
+    }
+
+    .home-page .hero {
+        width: calc(100% - 22px);
+        min-height: 590px;
+        height: 74vh;
+        margin: 12px auto 22px;
+        border-radius: 22px;
+    }
+
+    .home-page .hero-background {
+        object-position: 58% center;
+    }
+
+    .home-page .hero::after {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(40, 29, 22, .76) 0%,
+                rgba(55, 39, 28, .48) 65%,
+                rgba(55, 39, 28, .20) 100%
+            ),
+            linear-gradient(0deg, rgba(38, 27, 20, .20), transparent 55%);
+    }
+
+    .home-page .hero-copy {
+        left: 25px;
+        right: 22px;
+        top: 52%;
+        max-width: 430px;
+        padding: 18px 0;
+    }
+
+    .home-page .hero-copy::before {
+        font-size: 8px;
+        letter-spacing: .17em;
+        margin-bottom: 17px;
+    }
+
+    .home-page .hero h1 {
+        font-size: clamp(46px, 12vw, 64px);
+    }
+
+    .home-page .hero .intro {
+        max-width: 310px;
+        font-size: 14px;
+        line-height: 1.6;
+        margin: 18px 0 24px;
+    }
+
+    .home-page .manifesto-home {
+        grid-template-columns: 1fr;
+        gap: 26px;
+        padding: 38px 22px;
+    }
+
+    .home-page .manifesto-photo {
+        height: 250px;
+        border-radius: 20px;
+    }
+
+    .home-page .manifesto-copy h2,
+    .home-page .about-home-copy h2 {
+        font-size: clamp(32px, 9vw, 42px);
+    }
+
+    .home-page .manifesto-copy p:not(.eyebrow) {
+        font-size: 12px;
+        line-height: 1.75;
+    }
+
+    .home-page .universes-home {
+        padding: 42px 18px;
+    }
+
+    .home-page .universe-home-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .home-page .universe-home-card {
+        grid-template-columns: 1fr 1fr;
+        min-height: 185px;
+        border-radius: 20px;
+    }
+
+    .home-page .universe-home-card > img {
+        height: 100%;
+        min-height: 185px;
+    }
+
+    .home-page .universe-card-copy {
+        padding: 16px;
+    }
+
+    .home-page .universe-card-copy strong {
+        font-size: 22px;
+    }
+
+    .home-page .universe-card-copy > span:not(.outline-link) {
+        font-size: 10px;
+    }
+
+    .home-page .about-home-image {
+        border-radius: 20px;
+    }
+}
+
+@media (max-width: 380px) {
+    .home-page .universe-home-card {
+        grid-template-columns: 1fr;
+    }
+
+    .home-page .universe-home-card > img {
+        height: 170px;
+        min-height: 170px;
+    }
+
+    .home-page .hero-copy {
+        left: 20px;
+        right: 18px;
+    }
+}
+
+
+/* ==========================================================================
+   INDICADORES CASTANHOS E BOTÃO "VOLTAR AO TOPO"
+   A mesma cor de contraste da marca é usada em todos os indicadores.
+   ========================================================================== */
+
+:root {
+    --tp-active-brown: #72513b;
+}
+
+/* A página atual fica marcada com uma linha castanha. */
+.site-header .main-nav a.active::after,
+.home-page .site-header .main-nav a.active::after {
+    background: var(--tp-active-brown);
+    height: 2px;
+}
+
+/* Cada ícone social recebe a mesma linha ao passar o rato, focar ou clicar. */
+.site-header .header-social a,
+.home-page .site-header .header-social a {
+    position: relative;
+    text-decoration: none;
+}
+
+.site-header .header-social a::after,
+.home-page .site-header .header-social a::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    right: 5px;
+    bottom: -3px;
+    height: 2px;
+    border-radius: 10px;
+    background: var(--tp-active-brown);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform .22s ease;
+}
+
+.site-header .header-social a:hover::after,
+.site-header .header-social a:focus-visible::after,
+.site-header .header-social a.is-selected::after,
+.home-page .site-header .header-social a:hover::after,
+.home-page .site-header .header-social a:focus-visible::after,
+.home-page .site-header .header-social a.is-selected::after {
+    transform: scaleX(1);
+}
+
+.site-header .header-social a:hover,
+.site-header .header-social a:focus-visible,
+.site-header .header-social a.is-selected,
+.home-page .site-header .header-social a:hover,
+.home-page .site-header .header-social a:focus-visible,
+.home-page .site-header .header-social a.is-selected {
+    color: var(--tp-active-brown);
+}
+
+/* Botão discreto que aparece quando o visitante chega ao fim da página. */
+.back-to-top {
+    position: fixed;
+    right: clamp(18px, 3vw, 38px);
+    bottom: clamp(18px, 3vw, 34px);
+    z-index: 999;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-width: 48px;
+    height: 48px;
+    padding: 0 17px;
+    border: 1px solid rgba(255, 248, 240, .35);
+    border-radius: 999px;
+    background: var(--tp-active-brown);
+    color: #fffaf5;
+    box-shadow: 0 8px 24px rgba(48, 34, 24, .22);
+    font-family: "Manrope", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(12px);
+    transition: opacity .25s ease, visibility .25s ease, transform .25s ease,
+                background .2s ease, box-shadow .2s ease;
+}
+
+.back-to-top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: #4f392a;
+    box-shadow: 0 12px 28px rgba(48, 34, 24, .28);
+}
+
+.back-to-top svg {
+    width: 17px;
+    height: 17px;
+    flex: 0 0 auto;
+}
+
+.back-to-top:focus-visible {
+    outline: 3px solid rgba(114, 81, 59, .32);
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    .back-to-top {
+        right: 16px;
+        bottom: 16px;
+        min-width: 46px;
+        height: 46px;
+        padding: 0 14px;
+        font-size: 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .back-to-top,
+    .site-header .header-social a::after,
+    .home-page .site-header .header-social a::after {
+        transition: none;
+    }
+}
+
+
+/* ==========================================================================
+   CONTACTO — CARTÕES DIRETOS E COMPOSIÇÃO MAIS CUIDADA
+   ========================================================================== */
+
+.contact-layout {
+    grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+    gap: clamp(42px, 8vw, 118px);
+    align-items: start;
+    padding-top: clamp(34px, 5vw, 68px);
+    padding-bottom: clamp(72px, 9vw, 120px);
+}
+
+.contact-layout > div:first-child {
+    max-width: 520px;
+}
+
+.contact-layout > div:first-child > p:not(.eyebrow) {
+    max-width: 350px;
+    margin-top: 20px;
+    color: var(--tp-muted, #75685d);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.contact-layout h2 {
+    margin: 15px 0 0;
+    color: var(--tp-cocoa, #493629);
+    font-family: "Melodrama", Georgia, serif;
+    font-size: clamp(42px, 5vw, 66px);
+    line-height: 1.02;
+    letter-spacing: -.035em;
+}
+
+.contact-layout h2 em {
+    color: var(--tp-terracotta, #a9654d);
+    font-weight: 400;
+}
+
+.contact-cards {
+    display: grid;
+    gap: 12px;
+    margin-top: 30px;
+    max-width: 470px;
+}
+
+.contact-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 92px;
+    padding: 17px 19px;
+    border: 1px solid rgba(89, 68, 51, .13);
+    border-radius: 17px;
+    background: rgba(255, 252, 247, .62);
+    color: var(--tp-cocoa, #493629);
+    text-decoration: none;
+    box-shadow: 0 7px 22px rgba(62, 45, 31, .035);
+    transition: transform .22s ease, border-color .22s ease,
+                background .22s ease, box-shadow .22s ease;
+}
+
+.contact-card:hover,
+.contact-card:focus-visible {
+    transform: translateY(-3px);
+    border-color: rgba(169, 101, 77, .48);
+    background: #fffaf4;
+    box-shadow: 0 12px 28px rgba(62, 45, 31, .09);
+}
+
+.contact-card-whatsapp {
+    border-color: rgba(169, 101, 77, .32);
+    background: linear-gradient(110deg, #eee1d5, #f8f2e9);
+}
+
+.contact-card-icon {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    flex: 0 0 46px;
+    border-radius: 14px;
+    background: #e8d8ca;
+    color: var(--tp-cocoa, #493629);
+}
+
+.contact-card-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.contact-card-whatsapp .contact-card-icon {
+    background: var(--tp-terracotta, #a9654d);
+    color: #fffaf4;
+}
+
+.contact-card-copy {
+    display: grid;
+    min-width: 0;
+    gap: 4px;
+}
+
+.contact-card-copy small {
+    color: var(--tp-terracotta, #a9654d);
+    font-family: "Manrope", sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .17em;
+}
+
+.contact-card-copy strong {
+    overflow-wrap: anywhere;
+    color: var(--tp-cocoa, #493629);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .005em;
+}
+
+.contact-card-copy > span {
+    color: var(--tp-muted, #75685d);
+    font-size: 10px;
+}
+
+.contact-card-copy > span b {
+    color: var(--tp-terracotta, #a9654d);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.contact-card-arrow {
+    margin-left: auto;
+    align-self: flex-start;
+    color: var(--tp-terracotta, #a9654d);
+    font-size: 17px;
+}
+
+.contact-social-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 5px;
+}
+
+.contact-social-row a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    border: 1px solid rgba(89, 68, 51, .16);
+    border-radius: 999px;
+    color: var(--tp-cocoa, #493629);
+    font-size: 10px;
+    text-decoration: none;
+    transition: color .2s ease, border-color .2s ease, background .2s ease;
+}
+
+.contact-social-row a:hover {
+    border-color: var(--tp-terracotta, #a9654d);
+    background: #eee1d5;
+    color: var(--tp-cocoa, #493629);
+}
+
+.contact-social-row a span {
+    color: var(--tp-terracotta, #a9654d);
+}
+
+/* O formulário passa a ter uma superfície própria e mais confortável. */
+.contact-form {
+    gap: 21px;
+    padding: clamp(24px, 3.2vw, 40px);
+    border: 1px solid rgba(89, 68, 51, .12);
+    border-radius: 22px;
+    background: rgba(255, 252, 247, .56);
+    box-shadow: 0 14px 40px rgba(62, 45, 31, .055);
+}
+
+.contact-form label {
+    gap: 8px;
+    color: var(--tp-muted, #75685d);
+    font-size: 9px;
+    letter-spacing: .12em;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    min-height: 39px;
+    padding: 9px 2px 11px;
+    border-bottom-color: rgba(89, 68, 51, .25);
+    color: var(--tp-cocoa, #493629);
+    font-size: 13px;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-bottom-color: var(--tp-terracotta, #a9654d);
+}
+
+.contact-form textarea {
+    min-height: 112px;
+}
+
+.contact-form .form-button {
+    min-height: 46px;
+    padding: 13px 22px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--tp-cocoa, #493629);
+    color: #fffaf4;
+    font-size: 10px;
+    letter-spacing: .08em;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.contact-form .form-button:hover {
+    transform: translateY(-2px);
+    background: var(--tp-terracotta, #a9654d);
+}
+
+/* ==========================================================================
+   WHATSAPP FIXO — ATALHO PRESENTE EM TODAS AS PÁGINAS
+   ========================================================================== */
+
+.floating-whatsapp {
+    position: fixed;
+    right: clamp(17px, 3vw, 34px);
+    bottom: 24px;
+    z-index: 1200;
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    min-height: 58px;
+    padding: 7px 18px 7px 8px;
+    border: 1px solid rgba(255, 250, 244, .42);
+    border-radius: 999px;
+    background: var(--tp-cocoa, #493629);
+    color: #fffaf4;
+    text-decoration: none;
+    box-shadow: 0 10px 30px rgba(48, 34, 24, .24);
+    transition: transform .22s ease, background .22s ease, box-shadow .22s ease;
+    animation: whatsapp-gentle-pulse 3.2s ease-in-out infinite;
+}
+
+.floating-whatsapp:hover,
+.floating-whatsapp:focus-visible {
+    transform: translateY(-4px);
+    background: var(--tp-terracotta, #a9654d);
+    color: #fffaf4;
+    box-shadow: 0 14px 34px rgba(48, 34, 24, .29);
+}
+
+.floating-whatsapp-icon {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    border-radius: 50%;
+    background: var(--tp-terracotta, #a9654d);
+    color: #fffaf4;
+}
+
+.floating-whatsapp-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+.floating-whatsapp-label {
+    font-family: "Manrope", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .015em;
+    white-space: nowrap;
+}
+
+.floating-whatsapp-arrow {
+    margin-left: 2px;
+    color: #e7c2a9;
+    font-size: 15px;
+}
+
+@keyframes whatsapp-gentle-pulse {
+    0%, 78%, 100% { box-shadow: 0 10px 30px rgba(48, 34, 24, .24), 0 0 0 0 rgba(169, 101, 77, 0); }
+    88% { box-shadow: 0 10px 30px rgba(48, 34, 24, .24), 0 0 0 7px rgba(169, 101, 77, .13); }
+}
+
+.back-to-top {
+    bottom: 96px;
+}
+
+@media (max-width: 760px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 34px;
+        padding-top: 26px;
+    }
+
+    .contact-cards {
+        max-width: none;
+    }
+
+    .contact-form {
+        padding: 23px 19px;
+        border-radius: 18px;
+    }
+
+    .floating-whatsapp {
+        right: 15px;
+        bottom: 16px;
+        min-height: 54px;
+        padding: 6px 15px 6px 6px;
+        gap: 9px;
+    }
+
+    .floating-whatsapp-icon {
+        width: 40px;
+        height: 40px;
+        flex-basis: 40px;
+    }
+
+    .floating-whatsapp-label {
+        font-size: 10px;
+    }
+
+    .back-to-top {
+        bottom: 84px;
+        right: 18px;
+    }
+}
+
+@media (max-width: 390px) {
+    .contact-card {
+        gap: 12px;
+        padding: 14px;
+    }
+
+    .contact-card-icon {
+        width: 40px;
+        height: 40px;
+        flex-basis: 40px;
+    }
+
+    .contact-card-copy strong {
+        font-size: 11px;
+    }
+
+    .floating-whatsapp-label {
+        display: inline;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .floating-whatsapp {
+        animation: none;
+        transition: none;
+    }
+}
+
+/* ============================================================
+   INTERAÇÃO DAS FOTOGRAFIAS — EFEITO HOVER
+   Em desktop, ao passar o rato sobre uma fotografia, a imagem
+   aproxima-se ligeiramente, ganha luminosidade e profundidade.
+   Em dispositivos táteis, mantém-se o aspeto natural da imagem.
+   O movimento é suave e respeita a preferência por movimento
+   reduzido definida no sistema operativo.
+   ============================================================ */
+
+.hero-image img,
+.card-image img,
+.portfolio-item img,
+.about-image img,
+.manifesto-photo img,
+.about-home-image img,
+.closing-home > img,
+.universe-home-card > img,
+.portfolio-strip img,
+.portfolio-grid img {
+    transition:
+        transform .65s cubic-bezier(.2, .7, .25, 1),
+        filter .55s ease,
+        opacity .55s ease;
+    will-change: transform;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .hero-image:hover img,
+    .card-image:hover img,
+    .portfolio-item:hover img,
+    .about-image:hover img,
+    .manifesto-photo:hover img,
+    .about-home-image:hover img,
+    .closing-home:hover > img,
+    .universe-home-card:hover > img,
+    .portfolio-strip a:hover img,
+    .portfolio-grid a:hover img {
+        transform: scale(1.045);
+        filter: brightness(1.045) saturate(1.035);
+    }
+
+    .closing-home:hover > img {
+        transform: translateY(-50%) scale(1.035);
+    }
+
+    /* Realce subtil da moldura ao interagir com a fotografia. */
+    .hero-image,
+    .card-image,
+    .portfolio-item,
+    .about-image,
+    .manifesto-photo,
+    .about-home-image,
+    .closing-home,
+    .universe-home-card,
+    .portfolio-strip a,
+    .portfolio-grid a {
+        transition: box-shadow .45s ease, transform .45s ease;
+    }
+
+    .card-image:hover,
+    .portfolio-item:hover,
+    .about-image:hover,
+    .manifesto-photo:hover,
+    .about-home-image:hover,
+    .universe-home-card:hover,
+    .portfolio-strip a:hover,
+    .portfolio-grid a:hover {
+        box-shadow: 0 16px 34px rgba(67, 48, 36, .14);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-image img,
+    .card-image img,
+    .portfolio-item img,
+    .about-image img,
+    .manifesto-photo img,
+    .about-home-image img,
+    .closing-home > img,
+    .universe-home-card > img,
+    .portfolio-strip img,
+    .portfolio-grid img {
+        transition: none;
+        will-change: auto;
+    }
+}
+
+/*
+ * FOTOGRAFIA COMPLETA NA SECÇÃO "MAIS DO QUE FOTOGRAFAR"
+ * A imagem é vertical; usamos a proporção original para evitar cortar
+ * o rosto, a objetiva ou qualquer parte do retrato.
+ */
+.home-page .manifesto-home {
+    grid-template-columns: minmax(260px, .82fr) minmax(0, 1fr);
+    align-items: center;
+}
+
+.home-page .manifesto-photo {
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    justify-self: center;
+    background: #e8dfd5;
+    overflow: hidden;
+}
+
+.home-page .manifesto-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    transform: none;
+}
+
+.home-page .manifesto-photo:hover img {
+    transform: scale(1.015);
+}
+
+@media (max-width: 900px) {
+    .home-page .manifesto-home {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+
+    .home-page .manifesto-photo {
+        width: min(100%, 430px);
+        max-width: 430px;
+        aspect-ratio: 2 / 3;
+    }
+
+    .home-page .manifesto-copy {
+        width: 100%;
+        max-width: 680px;
+        margin-inline: auto;
+    }
+}
+
+@media (max-width: 560px) {
+    .home-page .manifesto-home {
+        padding: 34px 20px;
+    }
+
+    .home-page .manifesto-photo {
+        width: min(100%, 360px);
+        border-radius: 18px;
+    }
+}
+
+/* CORREÇÃO DEFINITIVA: retrato completo na secção manifesto da página inicial.
+   A altura passa a ser determinada pela proporção real do ficheiro (sem recorte). */
+.home-page .manifesto-home .manifesto-photo {
+    display: block !important;
+    width: 100% !important;
+    max-width: 440px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: auto !important;
+    overflow: visible !important;
+    justify-self: center;
+    border-radius: 22px;
+    background: transparent !important;
+}
+
+.home-page .manifesto-home .manifesto-photo img {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    object-fit: unset !important;
+    object-position: center !important;
+    transform: none !important;
+    border-radius: inherit;
+}
+
+.home-page .manifesto-home .manifesto-photo:hover img {
+    transform: none !important;
+    filter: none !important;
+}
+
+@media (max-width: 900px) {
+    .home-page .manifesto-home .manifesto-photo {
+        width: min(100%, 430px) !important;
+        max-width: 430px !important;
+        height: auto !important;
+    }
+}
+
+@media (max-width: 560px) {
+    .home-page .manifesto-home .manifesto-photo {
+        width: min(100%, 360px) !important;
+        height: auto !important;
+    }
+}
+
+
+/* CARTÃO DE CASAL, FAMÍLIA E GESTAÇÃO: preserva a fotografia vertical completa. */
+.card-image-portrait {
+    height: auto;
+    aspect-ratio: 3 / 4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, #eee7de, #e2d7ca);
+    border-radius: 20px;
+}
+
+.card-image-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    transform: none !important;
+}
+
+.service-kicker {
+    margin: 24px 0 9px;
+    color: var(--tp-brown, #80634f);
+    font-family: 'Manrope', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .19em;
+    line-height: 1.6;
+}
+
+.universe-grid article > h3 {
+    margin-top: 8px;
+    margin-bottom: 12px;
+    font-family: 'Melodrama', Georgia, serif;
+    font-size: clamp(29px, 3vw, 40px);
+    line-height: 1.08;
+    letter-spacing: -.025em;
+}
+
+.universe-grid article > p:not(.service-kicker) {
+    max-width: 560px;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #62564b;
+}
+
+.universe-grid article > p strong {
+    display: inline-block;
+    margin-bottom: 5px;
+    color: #38291f;
+    font-weight: 600;
+}
+
+@media (max-width: 760px) {
+    .card-image-portrait {
+        aspect-ratio: 3 / 4;
+        height: auto;
+    }
+    .universe-grid article > h3 {
+        font-size: clamp(28px, 7vw, 36px);
+    }
+}
+
+
+/* RETRATOS & ENSAIOS PESSOAIS: apresenta a fotografia vertical completa,
+   sem cortar o rosto, as mãos ou outros elementos importantes. */
+.card-image-retratos {
+    height: 560px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, #e8dfd4 0%, #d9cabb 100%);
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.card-image-retratos img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    transition: transform .7s ease, filter .7s ease;
+}
+
+.universe-grid article:hover .card-image-retratos img {
+    transform: scale(1.025);
+}
+
+.service-kicker {
+    margin: 22px 0 8px;
+    color: #956b55;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .19em;
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .card-image-retratos { height: 520px; }
+}
+
+@media (max-width: 650px) {
+    .card-image-retratos { height: min(125vw, 520px); min-height: 390px; border-radius: 18px; }
+    .card-image-retratos img { object-fit: contain; }
+    .service-kicker { margin-top: 17px; }
+}
+
+
+/* Fotografia vertical de Casamentos & Celebrações:
+   mantém a imagem completa visível, sem cortar mãos, alianças ou bouquet. */
+.universe-grid article:nth-of-type(3) .card-image {
+    background: #e4dbcf;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.universe-grid article:nth-of-type(3) .card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    transition: transform .7s;
+}
+.universe-grid article:nth-of-type(3):hover .card-image img {
+    transform: scale(1.025);
+}
+
+
+/* GALERIA PESSOAS & MOMENTOS — molduras uniformes e fotografia integral.
+   Todas as categorias usam a mesma área visual; object-fit: contain
+   evita cortes nas fotografias verticais e mantém a imagem original visível. */
+.universe-grid article .card-image {
+    width: 100%;
+    height: clamp(340px, 34vw, 460px) !important;
+    aspect-ratio: 4 / 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #eee8df 0%, #e2d8cd 100%);
+    box-shadow: 0 10px 28px rgba(58, 42, 31, .07);
+}
+.universe-grid article .card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    image-rendering: auto;
+    transition: transform .65s cubic-bezier(.2, .7, .25, 1), filter .55s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+    .universe-grid article:hover .card-image img {
+        transform: scale(1.025);
+        filter: brightness(1.035) saturate(1.025);
+    }
+}
+@media (max-width: 760px) {
+    .universe-grid article .card-image {
+        height: clamp(300px, 105vw, 440px) !important;
+        border-radius: 17px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .universe-grid article .card-image img { transition: none; }
+}
+
+
+/* ================================================================
+   REFINAMENTO VISUAL — cartões leves, fotografia uniforme e hover
+   ================================================================ */
+:root {
+  --tp-ink: #302820;
+  --tp-brown: #8d604b;
+  --tp-line: rgba(73, 57, 45, .13);
+  --tp-paper: #f3eee6;
+}
+
+/* Cartões sem molduras pesadas: a fotografia é a protagonista. */
+.universe-grid {
+  gap: clamp(24px, 3vw, 46px);
+}
+.universe-grid article {
+  min-width: 0;
+  padding: 0;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transition: transform .35s ease;
+}
+.universe-grid article:hover {
+  transform: translateY(-4px);
+}
+.universe-grid article .card-image {
+  height: auto !important;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid rgba(62, 48, 37, .10);
+  border-radius: 15px;
+  background: #e4dcd1;
+  box-shadow: 0 7px 22px rgba(49, 37, 28, .055);
+  isolation: isolate;
+}
+.universe-grid article .card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover !important;
+  object-position: center center;
+  transform: scale(1.001);
+  transition: transform .75s cubic-bezier(.2,.7,.2,1), filter .55s ease;
+  will-change: transform;
+}
+.universe-grid article:hover .card-image img {
+  transform: scale(1.055);
+  filter: saturate(1.06) contrast(1.025);
+}
+.universe-grid article .service-kicker {
+  margin: 16px 0 7px;
+  color: var(--tp-brown);
+  font-size: 9px;
+  line-height: 1.5;
+  font-weight: 700;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+.universe-grid article h3 {
+  margin: 0 0 10px;
+  font-size: clamp(22px, 2vw, 29px);
+  line-height: 1.12;
+  letter-spacing: -.025em;
+}
+.universe-grid article > p:not(.service-kicker) {
+  max-width: 58ch;
+  color: #71685f;
+  font-size: 13px;
+  line-height: 1.85;
+}
+.universe-grid article > p strong {
+  display: inline-block;
+  margin-bottom: 5px;
+  color: #40362e;
+  font-weight: 600;
+}
+
+/* Interação coerente também nas restantes fotografias do site. */
+.card-image, .portfolio-item, .manifesto-photo,
+.universe-home-card, .portfolio-strip a, .portfolio-grid a {
+  border-radius: 15px;
+  overflow: hidden;
+}
+.card-image img, .portfolio-item img, .manifesto-photo img,
+.universe-home-card > img, .portfolio-strip img, .portfolio-grid img {
+  transition: transform .75s cubic-bezier(.2,.7,.2,1), filter .55s ease;
+}
+.card-image:hover img, .portfolio-item:hover img,
+.manifesto-photo:hover img, .universe-home-card:hover > img,
+.portfolio-strip a:hover img, .portfolio-grid a:hover img {
+  transform: scale(1.045);
+  filter: saturate(1.07) contrast(1.02);
+}
+
+/* Molduras finas e consistentes nas imagens editoriais. */
+.hero-image, .manifesto-photo, .card-image,
+.portfolio-item, .portfolio-strip a, .portfolio-grid a {
+  border: 1px solid var(--tp-line);
+  border-radius: 17px;
+}
+
+/* Mantém a fotografia inteira em ecrãs tácteis, sem hover falso. */
+@media (hover: none) {
+  .universe-grid article:hover { transform: none; }
+  .universe-grid article:hover .card-image img,
+  .card-image:hover img, .portfolio-item:hover img,
+  .manifesto-photo:hover img, .universe-home-card:hover > img,
+  .portfolio-strip a:hover img, .portfolio-grid a:hover img {
+    transform: none;
+    filter: none;
+  }
+}
+@media (max-width: 700px) {
+  .universe-grid { gap: 34px; }
+  .universe-grid article .card-image { aspect-ratio: 4 / 3; border-radius: 13px; }
+  .universe-grid article h3 { font-size: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+
+
+/* ================================================================
+   DIREÇÃO TIPOGRÁFICA — referência Marketerizze, adaptada à Tayane Prim
+   Contraste editorial nos títulos + leitura limpa e contemporânea
+   nos textos funcionais. Mantém Melodrama e Manrope da identidade.
+   ================================================================ */
+:root {
+  --tp-font-display: "Melodrama", Georgia, serif;
+  --tp-font-text: "Manrope", Arial, sans-serif;
+}
+html, body {
+  font-family: var(--tp-font-text) !important;
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+h1, h2, h3, h4, h5, h6,
+.hero h1, .page-hero h1, .manifesto h2, .closing h2,
+.universe-card-copy strong, .home-page .universe-card-copy strong,
+.universe-grid article h3, .section-heading, .portfolio-title {
+  font-family: var(--tp-font-display) !important;
+  font-weight: 500 !important;
+  letter-spacing: -.035em;
+  font-kerning: normal;
+  text-wrap: balance;
+}
+h1, .hero h1, .page-hero h1 {
+  letter-spacing: -.045em;
+  line-height: .99;
+}
+h2, .manifesto h2, .closing h2 {
+  letter-spacing: -.04em;
+  line-height: 1.04;
+}
+h3, .universe-grid article h3 {
+  letter-spacing: -.025em;
+  line-height: 1.12;
+}
+p, li, a, button, input, select, textarea, label, small,
+.main-nav, .site-header, .service-kicker, .eyebrow, .section-kicker {
+  font-family: var(--tp-font-text) !important;
+}
+.main-nav a {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: -.015em;
+}
+.service-kicker, .eyebrow, .section-kicker {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+}
+body { font-size: 14px; line-height: 1.8; }
+p { letter-spacing: -.012em; }
+button, .button, .btn, .cta {
+  font-weight: 650;
+  letter-spacing: -.015em;
+}
+/* Ênfase editorial pontual, sem transformar toda a página em itálico. */
+.hero h1 em, .page-hero h1 em, .manifesto h2 em, .closing h2 em {
+  font-style: italic;
+  font-weight: 400;
+}
+@media (max-width: 760px) {
+  body { font-size: 13px; }
+  h1, .hero h1, .page-hero h1 { letter-spacing: -.04em; }
+}
+
+
+/* MARCAS & NEGÓCIOS — seis áreas de serviço */
+.brands-grid article { min-width: 0; }
+.brands-grid .card-image {
+    height: auto;
+    aspect-ratio: 16 / 10;
+    border-radius: 18px;
+    overflow: hidden;
+    background: linear-gradient(145deg, #e9e0d6, #d8c9bb);
+    box-shadow: 0 12px 30px rgba(58, 42, 30, .07);
+}
+.brands-grid .card-image img {
+    display: block; width: 100%; height: 100%;
+    object-fit: cover; object-position: center;
+    transition: transform .75s cubic-bezier(.2,.7,.2,1), filter .75s ease;
+}
+.brands-grid article:hover .card-image img {
+    transform: scale(1.045); filter: saturate(1.06);
+}
+.brands-grid .service-kicker {
+    margin: 20px 0 8px; color: #956b55;
+    font-family: 'Manrope', sans-serif; font-size: 9px;
+    font-weight: 700; letter-spacing: .19em; line-height: 1.6;
+}
+.brands-grid article > h3 { margin-top: 7px; }
+@media (max-width: 650px) {
+    .brands-grid .card-image { aspect-ratio: 4 / 3; border-radius: 15px; }
+    .brands-grid .service-kicker { margin-top: 16px; }
+}
+
+
+/* PERFORMANCE: defer off-screen section rendering without changing the visual design. */
+@media (min-width: 700px) {
+  main > section:not(:first-child) { content-visibility: auto; contain-intrinsic-size: auto 720px; }
+}
+img { image-rendering: auto; }
+
+
+/* ACABAMENTO EDITORIAL — molduras variadas, finas e com mais personalidade. */
+:root { --tp-frame-line: rgba(91, 65, 48, .16); }
+.card-image, .portfolio-item, .about-image, .manifesto-photo,
+.about-home-image, .portfolio-strip a, .portfolio-grid a,
+.universe-home-card {
+  border: 1px solid var(--tp-frame-line) !important;
+  box-shadow: 0 8px 22px rgba(67,48,36,.055);
+}
+/* Variação controlada de formas: cada fotografia ganha um recorte próprio. */
+.universe-grid article:nth-child(4n+1) .card-image,
+.portfolio-grid a:nth-child(4n+1), .portfolio-strip a:nth-child(4n+1) {
+  border-radius: 34px 8px 34px 8px !important;
+}
+.universe-grid article:nth-child(4n+2) .card-image,
+.portfolio-grid a:nth-child(4n+2), .portfolio-strip a:nth-child(4n+2) {
+  border-radius: 8px 34px 8px 34px !important;
+}
+.universe-grid article:nth-child(4n+3) .card-image,
+.portfolio-grid a:nth-child(4n+3), .portfolio-strip a:nth-child(4n+3) {
+  border-radius: 50% 50% 12px 12px / 22% 22% 12px 12px !important;
+}
+.universe-grid article:nth-child(4n) .card-image,
+.portfolio-grid a:nth-child(4n), .portfolio-strip a:nth-child(4n) {
+  border-radius: 22px 22px 22px 4px !important;
+}
+.manifesto-photo { border-radius: 52px 12px 52px 12px !important; }
+.about-image, .about-home-image { border-radius: 12px 46px 12px 46px !important; }
+.hero-image { border-radius: 10px 58px 10px 58px !important; }
+.universe-home-card { border-radius: 28px 8px 28px 8px !important; }
+.card-image img, .portfolio-item img, .portfolio-strip img, .portfolio-grid img,
+.manifesto-photo img, .about-image img, .about-home-image img { border-radius: inherit; }
+
+/* A câmara passa a estar frontal e alinhada, sem fotografia inclinada ou recorte estranho. */
+.closing-home { border-radius: 22px !important; }
+.closing-home > img {
+  right: clamp(24px, 6vw, 90px) !important;
+  bottom: 18px !important;
+  width: clamp(150px, 18vw, 230px) !important;
+  height: auto !important;
+  max-height: 165px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  mix-blend-mode: normal !important;
+  opacity: .94 !important;
+  transform: none !important;
+  filter: drop-shadow(0 12px 18px rgba(35,24,17,.22));
+  background: rgba(244,235,222,.12);
+  border: 1px solid rgba(255,245,233,.22);
+  border-radius: 28px 8px 28px 8px !important;
+  padding: 8px;
+}
+@media (hover:hover) and (pointer:fine) {
+ .closing-home:hover > img { transform: translateY(-4px) !important; }
+}
+@media (max-width:760px) {
+ .closing-home > img { width: 112px !important; max-height: 112px !important; right: 16px !important; bottom: 14px !important; opacity:.72 !important; }
+ .manifesto-photo { border-radius: 34px 8px 34px 8px !important; }
+}
+@media (prefers-reduced-motion: reduce) { .closing-home > img { transition:none !important; } }
+
+/* CORREÇÃO MOBILE — manter a seta alinhada dentro do botão Explorar. */
+@media (max-width: 760px) {
+  .outline-link {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) 22px;
+    align-items: center;
+    justify-content: initial;
+    gap: 8px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    white-space: normal;
+    overflow: hidden;
+    flex-wrap: nowrap !important;
+  }
+  .outline-link b {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: end;
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    line-height: 1;
+    margin: 0;
+    flex: none;
+    white-space: nowrap;
+  }
+}
+
+
+/* CRÉDITO MARKETERIZZE — destaque discreto, interativo e coerente com a identidade */
+.developer-credit {
+    display: inline-flex;
+    vertical-align: middle;
+    margin-left: 16px;
+}
+
+.developer-credit-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 999px;
+    background: linear-gradient(135deg, #a96750 0%, #87513e 100%);
+    color: #fff8ef !important;
+    font-size: 9px;
+    line-height: 1;
+    letter-spacing: .025em;
+    text-decoration: none !important;
+    box-shadow: 0 3px 10px rgba(77,48,35,.12);
+    transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
+    white-space: nowrap;
+}
+
+.developer-credit-link strong {
+    font-weight: 700;
+    letter-spacing: .035em;
+}
+
+.developer-credit-link .credit-label {
+    opacity: .82;
+}
+
+.developer-credit-link .credit-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 15px;
+    height: 15px;
+    margin-left: 2px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.17);
+    font-size: 11px;
+    transition: transform .22s ease, background .22s ease;
+}
+
+.developer-credit-link:hover,
+.developer-credit-link:focus-visible {
+    background: linear-gradient(135deg, #bd795e 0%, #985b45 100%);
+    box-shadow: 0 7px 18px rgba(77,48,35,.22);
+    transform: translateY(-2px);
+    outline: none;
+}
+
+.developer-credit-link:hover .credit-arrow,
+.developer-credit-link:focus-visible .credit-arrow {
+    transform: translate(2px, -2px);
+    background: rgba(255,255,255,.28);
+}
+
+@media (max-width: 850px) {
+    .developer-credit { margin: 9px 0 0; }
+    .developer-credit-link { padding: 8px 13px; font-size: 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .developer-credit-link, .developer-credit-link .credit-arrow { transition: none; }
+}
+
+
+/* Manifesto visual da página Sobre */
+.about-manifesto {
+    padding: 34px 6.5% 90px;
+    background: #f3eee7;
+}
+.manifesto-photo-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    min-height: 430px;
+    overflow: hidden;
+    background: #292522;
+}
+.manifesto-photo {
+    min-width: 0;
+    height: 430px;
+    overflow: hidden;
+    background: #39332e;
+}
+.manifesto-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    opacity: .78;
+}
+.manifesto-photo:nth-child(1) img { object-position: center 42%; }
+.manifesto-photo:nth-child(2) img { object-position: center 42%; }
+.manifesto-photo:nth-child(3) img { object-position: center 35%; }
+.manifesto-photo:nth-child(4) img { object-position: center 35%; }
+.manifesto-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 48%;
+    left: 26%;
+    padding: 42px 4.5%;
+    color: #f7f2eb;
+    background: rgba(25, 23, 22, .76);
+}
+.manifesto-overlay .eyebrow {
+    color: #d7c2ae;
+    font-size: 9px;
+    letter-spacing: .24em;
+    margin: 0 0 18px;
+}
+.manifesto-overlay h2 {
+    font-family: 'Melodrama', serif;
+    font-size: clamp(32px, 3.2vw, 48px);
+    line-height: 1.08;
+    font-weight: 400;
+    margin: 0 0 20px;
+}
+.manifesto-line {
+    display: block;
+    width: 42px;
+    height: 2px;
+    background: #b9785f;
+    margin: 0 0 18px;
+}
+.manifesto-overlay p:not(.eyebrow) {
+    max-width: 490px;
+    font-size: 11px;
+    line-height: 1.7;
+    color: rgba(247,242,235,.92);
+    margin: 0 0 12px;
+}
+@media (max-width: 850px) {
+    .about-manifesto { padding: 20px 6% 65px; }
+    .manifesto-photo-grid { min-height: 390px; }
+    .manifesto-photo { height: 390px; }
+    .manifesto-overlay { width: 58%; left: 21%; padding: 30px 4%; }
+}
+@media (max-width: 650px) {
+    .about-manifesto { padding: 10px 5% 55px; }
+    .manifesto-photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        min-height: 620px;
+    }
+    .manifesto-photo { height: 310px; }
+    .manifesto-overlay {
+        width: 76%;
+        left: 12%;
+        padding: 26px 7%;
+    }
+    .manifesto-overlay h2 { font-size: 32px; }
+    .manifesto-overlay p:not(.eyebrow) { font-size: 10px; }
+}
+
+
+/* Colagem editorial de cinco fotografias — página Sobre */
+.about-manifesto {
+    padding: 38px 5.5% 82px;
+    background: #f3eee7;
+}
+.manifesto-photo-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    min-height: 430px;
+    overflow: hidden;
+    isolation: isolate;
+    background: #211f1e;
+}
+.manifesto-photo {
+    min-width: 0;
+    height: 430px;
+    overflow: hidden;
+    background: #292522;
+}
+.manifesto-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    opacity: .76;
+}
+.manifesto-photo:nth-child(1) img { object-position: 52% center; }
+.manifesto-photo:nth-child(2) img { object-position: 48% center; }
+.manifesto-photo:nth-child(3) img { object-position: center 38%; }
+.manifesto-photo:nth-child(4) img { object-position: center 40%; }
+.manifesto-photo:nth-child(5) img { object-position: 55% center; }
+.manifesto-overlay {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 46%;
+    left: 27%;
+    padding: 40px 4.2%;
+    color: #f7f2eb;
+    background: rgba(25, 23, 22, .78);
+}
+.manifesto-overlay .eyebrow {
+    color: #d7c2ae;
+    font-size: 9px;
+    letter-spacing: .24em;
+    margin: 0 0 16px;
+}
+.manifesto-overlay h2 {
+    font-family: 'Melodrama', serif;
+    font-size: clamp(30px, 3.1vw, 46px);
+    line-height: 1.08;
+    font-weight: 400;
+    margin: 0 0 18px;
+}
+.manifesto-line {
+    display: block;
+    width: 42px;
+    height: 2px;
+    background: #b9785f;
+    margin: 0 0 16px;
+}
+.manifesto-overlay p:not(.eyebrow) {
+    max-width: 490px;
+    font-size: 10px;
+    line-height: 1.65;
+    color: rgba(247,242,235,.94);
+    margin: 0 0 10px;
+}
+@media (max-width: 850px) {
+    .about-manifesto { padding: 24px 5% 65px; }
+    .manifesto-photo-grid, .manifesto-photo { height: 360px; min-height: 360px; }
+    .manifesto-overlay { width: 58%; left: 21%; padding: 28px 4%; }
+    .manifesto-overlay h2 { font-size: clamp(27px, 4vw, 36px); }
+    .manifesto-overlay p:not(.eyebrow) { font-size: 9px; }
+}
+@media (max-width: 600px) {
+    .about-manifesto { padding: 14px 4% 48px; }
+    .manifesto-photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: repeat(3, 190px);
+        min-height: 570px;
+        height: auto;
+    }
+    .manifesto-photo { height: 190px; min-height: 0; }
+    .manifesto-photo:nth-child(5) { grid-column: 1 / -1; }
+    .manifesto-overlay {
+        inset: 50% auto auto 50%;
+        transform: translate(-50%, -50%);
+        width: 88%;
+        padding: 24px 7%;
+    }
+    .manifesto-overlay .eyebrow { font-size: 7px; margin-bottom: 10px; }
+    .manifesto-overlay h2 { font-size: clamp(25px, 7vw, 32px); margin-bottom: 12px; }
+    .manifesto-line { margin-bottom: 11px; }
+    .manifesto-overlay p:not(.eyebrow) { font-size: 8px; line-height: 1.5; margin-bottom: 7px; }
+}
+
+
+/* Colagem editorial transferida para a página inicial, substituindo a fotografia individual com a lente. */
+.home-page .home-manifesto-collage {
+    padding: clamp(34px, 4.5vw, 64px) clamp(22px, 5.5vw, 78px) clamp(54px, 6vw, 82px);
+    margin: 0 auto;
+    background: #f3eee7;
+}
+.home-page .home-manifesto-collage .manifesto-photo-grid {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* AJUSTE EDITORIAL — colagem da página inicial: módulos uniformes e linhas retas. */
+.home-page .home-manifesto-collage {
+    padding: clamp(14px, 2vw, 26px) clamp(14px, 2.4vw, 34px) clamp(28px, 3vw, 42px) !important;
+    margin: 0 auto !important;
+    background: #f3eee7 !important;
+}
+.home-page .home-manifesto-collage .manifesto-photo-grid {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    grid-template-rows: 390px !important;
+    min-height: 390px !important;
+    height: 390px !important;
+    gap: 0 !important;
+    width: 100% !important;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    overflow: hidden !important;
+    border-radius: 0 !important;
+    background: rgba(33, 31, 30, .78) !important;
+}
+.home-page .home-manifesto-collage .manifesto-photo {
+    display: block !important;
+    width: 100% !important;
+    height: 390px !important;
+    min-height: 390px !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    overflow: hidden !important;
+    background: #292522 !important;
+}
+.home-page .home-manifesto-collage .manifesto-photo img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    filter: grayscale(100%) !important;
+    opacity: .82 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+}
+.home-page .home-manifesto-collage .manifesto-overlay {
+    inset: 0 20% !important;
+    left: 20% !important;
+    width: 60% !important;
+    height: 100% !important;
+    box-sizing: border-box !important;
+    padding: clamp(24px, 3vw, 42px) clamp(24px, 3.2vw, 46px) !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: rgba(25, 23, 22, .78) !important;
+}
+@media (max-width: 850px) {
+    .home-page .home-manifesto-collage .manifesto-photo-grid {
+        grid-template-rows: 330px !important;
+        height: 330px !important;
+        min-height: 330px !important;
+    }
+    .home-page .home-manifesto-collage .manifesto-photo,
+    .home-page .home-manifesto-collage .manifesto-photo img {
+        height: 330px !important;
+        min-height: 330px !important;
+    }
+    .home-page .home-manifesto-collage .manifesto-overlay {
+        inset: 0 15% !important;
+        left: 15% !important;
+        width: 70% !important;
+    }
+}
+@media (max-width: 600px) {
+    .home-page .home-manifesto-collage {
+        padding: 12px 12px 30px !important;
+    }
+    .home-page .home-manifesto-collage .manifesto-photo-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+        grid-template-rows: 270px !important;
+        height: 270px !important;
+        min-height: 270px !important;
+    }
+    .home-page .home-manifesto-collage .manifesto-photo,
+    .home-page .home-manifesto-collage .manifesto-photo img {
+        height: 270px !important;
+        min-height: 270px !important;
+    }
+    .home-page .home-manifesto-collage .manifesto-overlay {
+        inset: 0 8% !important;
+        left: 8% !important;
+        width: 84% !important;
+        padding: 18px 18px !important;
+    }
+    .home-page .home-manifesto-collage .manifesto-overlay h2 {
+        font-size: clamp(20px, 5.5vw, 27px) !important;
+    }
+    .home-page .home-manifesto-collage .manifesto-overlay p:not(.eyebrow) {
+        font-size: 8px !important;
+        line-height: 1.45 !important;
+    }
+}
+
+/* CORREÇÃO MOBILE — manifesto da página inicial: fotos em faixa e texto legível abaixo. */
+@media (max-width: 600px) {
+  .home-page .home-manifesto-collage {
+    padding: 10px 10px 28px !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-photo-grid {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    grid-template-rows: 170px auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    gap: 0 !important;
+    overflow: hidden !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-photo,
+  .home-page .home-manifesto-collage .manifesto-photo img {
+    display: block !important;
+    width: 100% !important;
+    height: 170px !important;
+    min-height: 170px !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-photo img {
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-overlay {
+    position: relative !important;
+    inset: auto !important;
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    transform: none !important;
+    display: flex !important;
+    width: 100% !important;
+    height: auto !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: 25px 22px 24px !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: rgba(33, 31, 30, .78) !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-overlay .eyebrow {
+    font-size: 8px !important;
+    line-height: 1.4 !important;
+    letter-spacing: .18em !important;
+    margin: 0 0 12px !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-overlay h2 {
+    max-width: 100% !important;
+    font-size: clamp(27px, 8vw, 34px) !important;
+    line-height: 1.08 !important;
+    margin: 0 0 14px !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-line {
+    margin: 0 0 13px !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-overlay p:not(.eyebrow) {
+    max-width: 100% !important;
+    font-size: 11px !important;
+    line-height: 1.6 !important;
+    margin: 0 0 9px !important;
+    overflow-wrap: anywhere !important;
+  }
+}
+
+/* LAYOUT VERTICAL EDITORIAL — tablets e celulares: composição inspirada na referência enviada. */
+@media (max-width: 1024px) {
+  .home-page .home-manifesto-collage {
+    padding: 18px 5vw 42px !important;
+    background: #f3eee7 !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-photo-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-rows: 0.78fr 0.82fr 2.55fr 1.08fr !important;
+    grid-template-areas:
+      "top top"
+      "second second"
+      "middle-left middle-right"
+      "bottom bottom" !important;
+    width: min(100%, 520px) !important;
+    height: clamp(560px, 150vw, 760px) !important;
+    min-height: 0 !important;
+    margin: 0 auto !important;
+    gap: 0 !important;
+    overflow: hidden !important;
+    position: relative !important;
+    background: rgba(33, 31, 30, .78) !important;
+    border: 1px solid rgba(75, 58, 49, .18) !important;
+    border-radius: 0 !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-photo,
+  .home-page .home-manifesto-collage .manifesto-photo img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    overflow: hidden !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-photo img {
+    object-fit: cover !important;
+    filter: grayscale(100%) !important;
+    opacity: .88 !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-photo:nth-child(1) { grid-area: top !important; }
+  .home-page .home-manifesto-collage .manifesto-photo:nth-child(2) { grid-area: second !important; }
+  .home-page .home-manifesto-collage .manifesto-photo:nth-child(3) { grid-area: middle-left !important; }
+  .home-page .home-manifesto-collage .manifesto-photo:nth-child(4) { grid-area: middle-right !important; }
+  .home-page .home-manifesto-collage .manifesto-photo:nth-child(5) { grid-area: bottom !important; }
+  .home-page .home-manifesto-collage .manifesto-photo:nth-child(1) img { object-position: center 42% !important; }
+  .home-page .home-manifesto-collage .manifesto-photo:nth-child(2) img { object-position: center 42% !important; }
+  .home-page .home-manifesto-collage .manifesto-photo:nth-child(3) img { object-position: center 35% !important; }
+  .home-page .home-manifesto-collage .manifesto-photo:nth-child(4) img { object-position: center 35% !important; }
+  .home-page .home-manifesto-collage .manifesto-photo:nth-child(5) img { object-position: center 38% !important; }
+  .home-page .home-manifesto-collage .manifesto-overlay {
+    position: absolute !important;
+    z-index: 3 !important;
+    inset: 36% 0 22% 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+    width: 100% !important;
+    height: auto !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: clamp(22px, 5vw, 34px) clamp(22px, 6vw, 38px) !important;
+    margin: 0 !important;
+    transform: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: rgba(25, 23, 22, .82) !important;
+    color: #f7f2eb !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-overlay .eyebrow {
+    font-size: clamp(7px, 1.5vw, 9px) !important;
+    line-height: 1.4 !important;
+    letter-spacing: .2em !important;
+    margin: 0 0 12px !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-overlay h2 {
+    max-width: 100% !important;
+    font-size: clamp(25px, 5.2vw, 36px) !important;
+    line-height: 1.08 !important;
+    margin: 0 0 14px !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-line { margin: 0 0 12px !important; }
+  .home-page .home-manifesto-collage .manifesto-overlay p:not(.eyebrow) {
+    max-width: 100% !important;
+    font-size: clamp(9px, 1.65vw, 11px) !important;
+    line-height: 1.48 !important;
+    margin: 0 0 9px !important;
+    overflow-wrap: normal !important;
+  }
+}
+@media (max-width: 600px) {
+  .home-page .home-manifesto-collage { padding: 12px 4vw 30px !important; }
+  .home-page .home-manifesto-collage .manifesto-photo-grid {
+    width: min(100%, 390px) !important;
+    height: clamp(500px, 160vw, 650px) !important;
+    grid-template-rows: .72fr .78fr 2.65fr 1.05fr !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-overlay {
+    inset: 35% 0 22% 0 !important;
+    padding: 22px 18px 20px !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-overlay .eyebrow { font-size: 7px !important; margin-bottom: 10px !important; }
+  .home-page .home-manifesto-collage .manifesto-overlay h2 { font-size: clamp(24px, 7.1vw, 30px) !important; margin-bottom: 11px !important; }
+  .home-page .home-manifesto-collage .manifesto-line { margin-bottom: 10px !important; }
+  .home-page .home-manifesto-collage .manifesto-overlay p:not(.eyebrow) { font-size: 9px !important; line-height: 1.45 !important; margin-bottom: 7px !important; }
+}
+
+
+/* AJUSTE FINAL — manifesto: manter apenas fotografias e tipografia, sem painel escuro */
+.home-page .home-manifesto-collage .manifesto-photo-grid { background: transparent !important; }
+.home-page .home-manifesto-collage .manifesto-photo img { opacity: 1 !important; }
+.home-page .home-manifesto-collage .manifesto-overlay {
+  background: transparent !important; box-shadow: none !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  color: #fff !important; text-shadow: 0 1px 9px rgba(0,0,0,.78) !important;
+}
+.home-page .home-manifesto-collage .manifesto-overlay * { text-shadow: 0 1px 9px rgba(0,0,0,.78) !important; }
+@media (max-width: 850px) {
+  .home-page .home-manifesto-collage .manifesto-overlay {
+    background: transparent !important; box-shadow: none !important;
+    backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+    color: #fff !important; text-shadow: 0 1px 9px rgba(0,0,0,.82) !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-overlay * { text-shadow: 0 1px 9px rgba(0,0,0,.82) !important; }
+}
+
+/* Ajustes do encerramento e rodapé */
+.closing-home-spacious {
+    margin-top: clamp(64px, 8vw, 112px);
+    margin-bottom: clamp(34px, 5vw, 64px);
+    min-height: 210px;
+    padding: 38px 7%;
+}
+.closing-home-spacious:before {
+    background: linear-gradient(90deg, rgba(67,43,27,.88), rgba(67,43,27,.68));
+}
+.closing-home-spacious > div {
+    max-width: 650px;
+}
+.closing-home-spacious h2 {
+    margin: 0 0 10px;
+}
+.site-footer-reworked {
+    padding: 38px 7% 22px;
+    display: grid;
+    grid-template-columns: 1.05fr 1.35fr 1.7fr 1fr;
+    column-gap: clamp(22px, 4vw, 58px);
+    row-gap: 22px;
+    align-items: start;
+}
+.site-footer-reworked .footer-brand .brand-logo {
+    width: min(190px, 100%);
+    height: auto;
+}
+.site-footer-reworked .footer-tagline {
+    margin: 0;
+    color: #62564b;
+    font-size: 11px;
+    line-height: 1.7;
+}
+.site-footer-reworked .footer-contact,
+.site-footer-reworked .footer-location {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #62564b;
+    font-size: 11px;
+}
+.footer-kicker {
+    color: #987b68;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: .16em;
+    margin-bottom: 3px;
+}
+.site-footer-reworked .footer-contact a {
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color .2s ease;
+}
+.site-footer-reworked .footer-contact a:hover {
+    color: #9a604b;
+}
+.site-footer-reworked .footer-socials {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    padding-top: 5px;
+}
+.site-footer-reworked .footer-socials a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #725747;
+    text-decoration: none;
+    font-size: 10px;
+    transition: color .2s ease, transform .2s ease;
+}
+.site-footer-reworked .footer-socials a:hover {
+    color: #a46650;
+    transform: translateY(-2px);
+}
+.site-footer-reworked .footer-socials svg {
+    width: 17px;
+    height: 17px;
+}
+.site-footer-reworked .footer-bottom {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 28px;
+    border-top: 1px solid rgba(69,54,42,.16);
+    padding-top: 17px;
+    margin-top: 4px;
+    font-size: 9px;
+}
+.site-footer-reworked .developer-credit {
+    margin-left: 0;
+    flex: 0 0 auto;
+}
+@media (max-width: 850px) {
+    .site-footer-reworked {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 24px;
+    }
+    .site-footer-reworked .footer-socials,
+    .site-footer-reworked .footer-bottom {
+        grid-column: 1 / -1;
+    }
+}
+@media (max-width: 600px) {
+    .closing-home-spacious {
+        margin-top: 52px;
+        margin-bottom: 28px;
+        padding: 32px 7%;
+        min-height: 0;
+    }
+    .site-footer-reworked {
+        grid-template-columns: 1fr;
+        padding: 32px 7% 20px;
+        row-gap: 20px;
+    }
+    .site-footer-reworked .footer-socials {
+        gap: 18px;
+        padding-top: 0;
+    }
+    .site-footer-reworked .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+
+/* Navegação complementar no rodapé, recuperada conforme a referência visual. */
+.site-footer-reworked .footer-menu {
+    grid-column: 3 / -1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: clamp(10px, 1.35vw, 22px);
+    padding-top: 5px;
+}
+.site-footer-reworked .footer-menu a {
+    color: #62564b;
+    text-decoration: none;
+    font-size: 10px;
+    white-space: nowrap;
+    transition: color .2s ease;
+}
+.site-footer-reworked .footer-menu a:hover { color: #9a604b; }
+@media (max-width: 850px) {
+    .site-footer-reworked .footer-menu { grid-column: 1 / -1; justify-content: flex-start; }
+}
+@media (max-width: 600px) {
+    .site-footer-reworked .footer-menu { gap: 12px 18px; }
+    .site-footer-reworked .footer-menu a { font-size: 11px; }
+}
+
+
+/* Ajustes aprovados para as duas primeiras sessões de Pessoas & Momentos. */
+.universe-grid article:nth-of-type(-n+2) > .service-kicker {
+    margin-top: 30px;
+    margin-bottom: 12px;
+}
+.universe-grid article:nth-of-type(-n+2) > h3 {
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+.universe-grid article:nth-of-type(-n+2) > p:not(.service-kicker) {
+    margin-top: 0;
+    line-height: 1.95;
+}
+@media (max-width: 760px) {
+    .universe-grid article:nth-of-type(-n+2) > .service-kicker { margin-top: 22px; }
+    .universe-grid article:nth-of-type(-n+2) > h3 { margin-bottom: 18px; }
+}
+
+/* Uniformizar a tipografia dos títulos das duas primeiras sessões. */
+.universe-grid article:nth-of-type(-n+2) > h3 {
+  font-family: var(--tp-font-display, 'Melodrama', Georgia, serif) !important;
+  font-size: clamp(22px, 2vw, 29px) !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  color: #40362e !important;
+  line-height: 1.12 !important;
+  letter-spacing: -.025em !important;
+  margin: 0 0 10px !important;
+}
+
+/* PESSOAS & MOMENTOS — igualar a moldura de Casamentos à de Experiências. */
+.universe-grid article:nth-child(3) .card-image {
+  border-radius: 22px 22px 22px 4px !important;
+}
+
+
+/* AJUSTE DE ENQUADRAMENTO — fotografia de marca pessoal.
+   Desloca o recorte para cima para manter o rosto visível no formato horizontal. */
+.brands-grid article:nth-of-type(2) .card-image img {
+    object-position: center 14% !important;
+}
+@media (max-width: 650px) {
+    .brands-grid article:nth-of-type(2) .card-image img {
+        object-position: center 12% !important;
+    }
+}
+
+
+/* TIPOGRAFIA GLOBAL — aplicar a mesma fonte editorial do título
+   “02. Fotografia de Marca Pessoal” em todos os títulos do site. */
+:where(h1, h2, h3, h4, h5, h6,
+       .title, .titulo, .section-title, .section-heading,
+       .page-title, .page-hero-title, .portfolio-title,
+       .service-title, .card-title, .universe-card-title,
+       .brands-grid article > h3, .universe-grid article > h3) {
+  font-family: var(--tp-font-display, "Melodrama", Georgia, serif) !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  font-kerning: normal;
+}
+
+/* FOTOGRAFIAS SEM CORTES — mostrar a imagem completa em todos os cartões,
+   galerias e secções editoriais, preservando a proporção original dos ficheiros. */
+body img:not(.brand-logo):not(.hero-background) {
+    object-fit: contain !important;
+    object-position: center center !important;
+}
+
+/* Evitar que o zoom de interação volte a cortar as extremidades das fotografias. */
+@media (hover: hover) and (pointer: fine) {
+    .hero-image:hover img,
+    .card-image:hover img,
+    .portfolio-item:hover img,
+    .about-image:hover img,
+    .manifesto-photo:hover img,
+    .about-home-image:hover img,
+    .universe-home-card:hover img,
+    .portfolio-strip a:hover img,
+    .portfolio-grid a:hover img {
+        transform: none !important;
+        filter: none !important;
+    }
+}
+
+/* Fundos neutros nas molduras para integrar naturalmente fotografias de
+   proporções diferentes sem ampliar nem esconder partes da imagem. */
+.card-image,
+.portfolio-item,
+.about-image,
+.about-home-image,
+.universe-home-card,
+.portfolio-strip a,
+.portfolio-grid a {
+    background-color: #e9e2d9;
+}
+
+
+/* CORREÇÃO DEFINITIVA — tipografia editorial uniforme em todos os títulos.
+   Usa a mesma família visual do título “02. Fotografia de Marca Pessoal”. */
+:root { --tp-font-display: "Melodrama", Georgia, serif; }
+h1, h2, h3, h4, h5, h6,
+.hero h1, .hero h2, .hero h3, .page-hero h1, .page-hero h2,
+.section-heading, .section-title, .page-title, .portfolio-title,
+.universe-grid article h3, .brands-grid article h3,
+.universe-card-copy strong, .home-page .universe-card-copy strong,
+[class*="title"], [class*="heading"] {
+  font-family: "Melodrama", Georgia, serif !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+}
+
+/* AJUSTE FINAL DE FOTOGRAFIAS — sem molduras e com enquadramento centrado.
+   Mantém a imagem completa para preservar rostos, pessoas e produtos. */
+.card-image,
+.hero-image,
+.manifesto-photo,
+.portfolio-item,
+.portfolio-strip a,
+.portfolio-grid a,
+.about-image,
+.about-home-image,
+.universe-home-card {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+.card-image::before,
+.card-image::after,
+.hero-image::before,
+.hero-image::after,
+.manifesto-photo::before,
+.manifesto-photo::after,
+.portfolio-item::before,
+.portfolio-item::after,
+.portfolio-strip a::before,
+.portfolio-strip a::after,
+.portfolio-grid a::before,
+.portfolio-grid a::after {
+  content: none !important;
+  display: none !important;
+}
+.card-image img,
+.hero-image img,
+.manifesto-photo img,
+.portfolio-item img,
+.portfolio-strip img,
+.portfolio-grid img,
+.about-image img,
+.about-home-image img,
+.universe-home-card > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain !important;
+  object-position: center center !important;
+  transform: none !important;
+  filter: none !important;
+}
+@media (hover: hover) and (pointer: fine) {
+  .card-image:hover img,
+  .hero-image:hover img,
+  .manifesto-photo:hover img,
+  .portfolio-item:hover img,
+  .portfolio-strip a:hover img,
+  .portfolio-grid a:hover img,
+  .about-image:hover img,
+  .about-home-image:hover img,
+  .universe-home-card:hover > img {
+    transform: none !important;
+    filter: none !important;
+  }
+}
+
+
+/* MARCAS & NEGÓCIOS — seis imagens com proporção rigorosamente uniforme.
+   O recorte é ajustado individualmente para manter rostos e produtos em destaque. */
+.brands-grid .card-image {
+  width: 100%; aspect-ratio: 16 / 10 !important; height: auto !important;
+  overflow: hidden; border: 0 !important; outline: 0 !important;
+  box-shadow: none !important; border-radius: 16px !important;
+  background: #e9e2d9;
+}
+.brands-grid .card-image img {
+  display: block; width: 100% !important; height: 100% !important;
+  object-fit: cover !important; object-position: center center !important;
+  transform: none !important; filter: none !important;
+}
+/* Retrato de marca pessoal: rosto e expressão na zona superior. */
+.brands-grid article:nth-of-type(2) .card-image img { object-position: center 18% !important; }
+/* Produto: manter os frascos e as mãos no centro do enquadramento. */
+.brands-grid article:nth-of-type(4) .card-image img { object-position: center 43% !important; }
+/* Campanha: preservar o rosto e a pose da modelo. */
+.brands-grid article:nth-of-type(5) .card-image img { object-position: center 22% !important; }
+/* Conteúdo empresarial: dar prioridade ao rosto e à cartela de cores. */
+.brands-grid article:nth-of-type(6) .card-image img { object-position: center 30% !important; }
+.brands-grid article:hover .card-image img { transform: none !important; filter: none !important; }
+@media (max-width: 650px) {
+  .brands-grid .card-image { aspect-ratio: 16 / 10 !important; border-radius: 13px !important; }
+}
+
+/* CORREÇÃO PONTUAL — a imagem 02 ocupa exatamente a mesma área da imagem 01. */
+.brands-grid article:nth-of-type(2) .card-image {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  aspect-ratio: 16 / 10 !important;
+  overflow: hidden !important;
+  justify-self: stretch !important;
+}
+.brands-grid article:nth-of-type(2) .card-image img {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 100% !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 18% !important;
+}
+
+/* CORREÇÃO PONTUAL — Produtos (04): mesma caixa horizontal de Gastronomia (03),
+   mantendo a fotografia vertical inteira para não cortar os frascos nem as mãos. */
+.brands-grid article:nth-of-type(4) .card-image {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  height: auto !important;
+  aspect-ratio: 16 / 10 !important;
+  overflow: hidden !important;
+  justify-self: stretch !important;
+  background: #eee8df !important;
+}
+.brands-grid article:nth-of-type(4) .card-image img {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+
+/* AJUSTE FINAL — imagens 04, 05 e 06 sem bandas laterais.
+   O recorte preenche integralmente a mesma caixa horizontal 16:10 das imagens 01–03. */
+.brands-grid article:nth-of-type(4) .card-image,
+.brands-grid article:nth-of-type(5) .card-image,
+.brands-grid article:nth-of-type(6) .card-image {
+  aspect-ratio: 16 / 10 !important;
+  overflow: hidden !important;
+  background: transparent !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+.brands-grid article:nth-of-type(4) .card-image img,
+.brands-grid article:nth-of-type(5) .card-image img,
+.brands-grid article:nth-of-type(6) .card-image img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+/* 04: frascos e mãos em primeiro plano. */
+.brands-grid article:nth-of-type(4) .card-image img { object-position: center 43% !important; }
+/* 05: enquadramento mais fechado, preservando rosto e pose. */
+.brands-grid article:nth-of-type(5) .card-image img { object-position: center 24% !important; }
+/* 06: manter rosto e leque de cores como elementos principais. */
+.brands-grid article:nth-of-type(6) .card-image img { object-position: center 30% !important; }
+
+/* TIPOGRAFIA GLOBAL — manter Melodrama em todos os títulos do site. */
+:where(h1, h2, h3, h4, h5, h6,
+       .title, .titulo, .section-title, .section-heading,
+       .page-title, .page-hero-title, .portfolio-title,
+       .service-title, .card-title, .universe-card-title,
+       .brands-grid article > h3, .universe-grid article > h3) {
+  font-family: var(--tp-font-display, "Melodrama", Georgia, serif) !important;
+  font-weight: 500 !important;
+  font-style: normal !important;
+  font-kerning: normal;
+}
+
+/* Página inicial: a terceira fotografia da faixa de portfólio segue o mesmo
+   acabamento arredondado das restantes, sem alterar outras galerias. */
+.portfolio-home .portfolio-strip a:nth-child(3) {
+  border-radius: 12px !important;
+  overflow: hidden !important;
+}
+
+/* AJUSTE PONTUAL — retrato maior na apresentação da página inicial. */
+.home-page .about-home-image {
+    width: 100%;
+    height: clamp(360px, 34vw, 430px);
+    max-width: none;
+    overflow: hidden;
+    border-radius: 190px 20px 100px 20px !important;
+    border: 1px solid rgba(91, 65, 48, .18);
+    box-shadow: 0 16px 38px rgba(58, 43, 30, .14);
+}
+.home-page .about-home-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 28%;
+    border-radius: inherit;
+}
+@media (max-width: 760px) {
+    .home-page .about-home-image {
+        height: clamp(300px, 82vw, 390px);
+        border-radius: 125px 18px 78px 18px !important;
+    }
+}
+
+/* AJUSTE PONTUAL — Ensaios Pessoais com a mesma proporção horizontal
+   da fotografia de Retratos de Família, apenas na página Pessoas & Momentos. */
+.universe-grid article:first-child .card-image.card-image-retratos {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 16 / 10 !important;
+  overflow: hidden !important;
+}
+.universe-grid article:first-child .card-image.card-image-retratos img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+}
+
+/* ACABAMENTO UNIFICADO — Pessoas & Momentos e Marcas & Negócios.
+   Todas as fotografias seguem a mesma moldura da imagem 01. Ensaios Pessoais. */
+.universe-grid article .card-image,
+.brands-grid article .card-image {
+  border: 1px solid rgba(62, 48, 37, .10) !important;
+  border-radius: 15px !important;
+  box-shadow: 0 7px 22px rgba(49, 37, 28, .055) !important;
+  overflow: hidden !important;
+}
+@media (max-width: 650px) {
+  .universe-grid article .card-image,
+  .brands-grid article .card-image {
+    border-radius: 15px !important;
+  }
+}
+/* Preenche toda a moldura com a própria fotografia, sem filetes claros laterais. */
+.universe-grid article .card-image img,
+.brands-grid article .card-image img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+}
+
+/* CORREÇÃO PONTUAL — fotografia da secção Sobre Mim na página inicial.
+   Preenche toda a moldura, sem faixas vazias nas extremidades. */
+.home-page .about-home-image {
+    background: transparent !important;
+}
+.home-page .about-home-image img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 28% !important;
+}
+
+/* CORREÇÃO DEFINITIVA — página Sobre (não a secção da página inicial).
+   A regra genérica de imagens estava a impor contain e a deixar faixas vazias.
+   Aqui a fotografia ocupa integralmente a moldura, sem alterar o retrato original. */
+.about.section-wrap .about-image {
+  overflow: hidden !important;
+  position: relative;
+}
+.about.section-wrap .about-image img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  margin: 0 !important;
+}
+
+/* Interação consistente para os botões de contacto das páginas internas. */
+.button-link {
+    transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+    cursor: pointer;
+}
+
+.button-link:hover,
+.button-link:focus-visible {
+    background: var(--tp-cocoa, #4f3325);
+    border-color: var(--tp-cocoa, #4f3325);
+    color: #fff8f0;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(31, 20, 13, .16);
+}
+
+.button-link:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 9px rgba(31, 20, 13, .12);
+}
+
+.button-link:focus-visible {
+    outline: 2px solid var(--tp-terracotta, #b9785e);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .button-link { transition: none; }
+    .button-link:hover,
+    .button-link:focus-visible,
+    .button-link:active { transform: none; }
+}
+
+/* INTERAÇÃO FOTOGRÁFICA GLOBAL — zoom subtil e suave ao passar o rato.
+   Aplica-se às fotografias de todas as páginas, sem afetar os logótipos. */
+img[alt]:not(.brand-logo) {
+  transition: transform .55s cubic-bezier(.2, .65, .3, 1), filter .55s ease;
+  transform-origin: center center;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  img[alt]:not(.brand-logo):hover,
+  .hero:hover .hero-background,
+  .manifesto-photo:hover img,
+  .universe-home-card:hover img,
+  .portfolio-strip:hover img,
+  .card-image:hover img,
+  .about-home-image:hover img,
+  .about-image:hover img {
+    transform: scale(1.045);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  img[alt]:not(.brand-logo) {
+    transition: none;
+  }
+}
+
+
+/* PORTFÓLIO DA PÁGINA INICIAL — zoom subtil individual ao passar o rato. */
+.portfolio-home .portfolio-strip a {
+  display: block;
+  overflow: hidden;
+}
+.portfolio-home .portfolio-strip a img {
+  transition: transform .45s cubic-bezier(.2, .65, .3, 1) !important;
+  transform: scale(1) !important;
+  transform-origin: center center;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .portfolio-home .portfolio-strip a:hover img,
+  .portfolio-home .portfolio-strip a:focus-visible img {
+    transform: scale(1.055) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-home .portfolio-strip a img { transition: none !important; }
+}
+
+/* INTERAÇÃO E LEGIBILIDADE — colagem editorial da página inicial */
+.home-page .home-manifesto-collage .manifesto-photo {
+  overflow: hidden !important;
+}
+.home-page .home-manifesto-collage .manifesto-photo img {
+  transform: scale(1) !important;
+  transition: transform .65s cubic-bezier(.2,.65,.3,1), filter .65s ease !important;
+  will-change: transform;
+}
+@media (hover: hover) and (pointer: fine) {
+  .home-page .home-manifesto-collage .manifesto-photo:hover img {
+    transform: scale(1.055) !important;
+    filter: grayscale(100%) brightness(1.08) !important;
+  }
+}
+
+/* No desktop, o fundo acompanha apenas o bloco de texto, não toda a faixa central. */
+@media (min-width: 1025px) {
+  .home-page .home-manifesto-collage .manifesto-overlay {
+    inset: auto !important;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: min(560px, calc(100% - 48px)) !important;
+    max-width: 560px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    box-sizing: border-box !important;
+    padding: clamp(24px, 2.8vw, 36px) clamp(24px, 3vw, 40px) !important;
+    transform: translate(-50%, -50%) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    background: rgba(31, 28, 26, .48) !important;
+    border: 1px solid rgba(255,255,255,.12) !important;
+    border-radius: 3px !important;
+    box-shadow: 0 14px 40px rgba(0,0,0,.18) !important;
+    backdrop-filter: blur(2px) !important;
+    -webkit-backdrop-filter: blur(2px) !important;
+    color: #f7f2eb !important;
+    text-shadow: none !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-overlay * {
+    text-shadow: none !important;
+  }
+}
+
+/* Em tablets, o painel também fica limitado ao conteúdo textual. */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .home-page .home-manifesto-collage .manifesto-overlay {
+    inset: auto !important;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: calc(100% - 36px) !important;
+    max-width: 560px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 24px 26px !important;
+    transform: translate(-50%, -50%) !important;
+    background: rgba(31, 28, 26, .50) !important;
+    border: 1px solid rgba(255,255,255,.12) !important;
+    border-radius: 3px !important;
+    box-shadow: 0 12px 32px rgba(0,0,0,.2) !important;
+    backdrop-filter: blur(2px) !important;
+    -webkit-backdrop-filter: blur(2px) !important;
+    text-shadow: none !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-overlay * { text-shadow: none !important; }
+}
+
+/* No celular, o texto permanece num bloco próprio abaixo das fotografias. */
+@media (max-width: 600px) {
+  .home-page .home-manifesto-collage .manifesto-overlay {
+    background: rgba(33, 31, 30, .78) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  .home-page .home-manifesto-collage .manifesto-overlay * { text-shadow: none !important; }
+}
+
+/* Seletor de idioma discreto no cabeçalho */
+.language-switch{display:flex;align-items:center;gap:7px;margin-left:14px;white-space:nowrap;font:600 10px/1 Manrope,sans-serif;letter-spacing:.12em;color:var(--text,#4b382d);}
+.language-switch button{appearance:none;border:0;background:transparent;padding:5px 2px;color:inherit;opacity:.55;font:inherit;letter-spacing:inherit;cursor:pointer;transition:opacity .2s ease,color .2s ease;}
+.language-switch button:hover,.language-switch button:focus-visible,.language-switch button.is-active{opacity:1;color:var(--accent,#8b604c);}
+.language-switch button:focus-visible{outline:1px solid currentColor;outline-offset:3px;border-radius:2px;}
+@media(max-width:900px){.language-switch{margin:12px auto 0;justify-content:center;}}
+
+/* Zoom da fotografia da seção Sobre Mim na página inicial. */
+.home-page .about-home-image {
+  overflow: hidden !important;
+}
+.home-page .about-home-image img {
+  transition: transform .7s cubic-bezier(.2, .7, .25, 1), filter .6s ease !important;
+  transform: scale(1) !important;
+  transform-origin: center center !important;
+  will-change: transform;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .home-page .about-home-image:hover img {
+    transform: scale(1.055) !important;
+    filter: brightness(1.035) saturate(1.025) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-page .about-home-image img { transition: none !important; }
+}
+
+/* ZOOM SUAVE — fotografia Sobre Mim na página interna e na página inicial. */
+.about .about-image,
+.home-page .about-home-image {
+  overflow: hidden !important;
+}
+.about .about-image img,
+.home-page .about-home-image img {
+  display: block;
+  transition: transform .7s cubic-bezier(.2, .7, .25, 1), filter .6s ease !important;
+  transform: scale(1) !important;
+  transform-origin: center center !important;
+  will-change: transform;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .about .about-image:hover img,
+  .home-page .about-home-image:hover img {
+    transform: scale(1.055) !important;
+    filter: brightness(1.035) saturate(1.025) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .about .about-image img,
+  .home-page .about-home-image img { transition: none !important; }
+}
+
+/* Ajustes finais de layout, leitura e navegação em telas menores. */
+:root {
+  color-scheme: light;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+html, body { width: 100%; min-width: 320px; overflow-x: clip; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+main, section, footer, header { min-width: 0; }
+img, svg, video { max-width: 100%; }
+button, input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+
+/* Cabeçalho flexível: mantém marca, menu e idioma acessíveis sem apertar a navegação. */
+.site-header {
+  min-height: 76px;
+  height: auto;
+  gap: clamp(12px, 2vw, 28px);
+  padding-inline: clamp(18px, 5.5vw, 84px);
+}
+.brand { flex: 0 0 auto; min-width: 0; }
+.brand-logo { width: auto; max-width: min(190px, 24vw); height: auto; max-height: 54px; object-fit: contain; }
+.main-nav { flex: 0 1 auto; min-width: 0; flex-wrap: wrap; justify-content: center; }
+.header-social { flex: 0 0 auto; }
+.language-switch { flex: 0 0 auto; margin-left: 0; }
+.menu-toggle { flex: 0 0 auto; min-width: 44px; min-height: 44px; cursor: pointer; }
+
+/* Evita colunas demasiado estreitas em portáteis e tablets. */
+.hero, .about-home, .about, .contact-layout, .manifesto-grid,
+.portfolio-head, .universes-home, .closing-home, .closing,
+.site-footer-reworked { min-width: 0; }
+.hero-copy, .about-copy, .about-home-copy, .manifesto-overlay,
+.portfolio-head > *, .contact-layout > *, .site-footer-reworked > * { min-width: 0; }
+.hero h1, .page-hero h1, .about-copy h2, .about-home-copy h2,
+.manifesto h2, .closing h2, .closing-home h2 {
+  font-size: clamp(2rem, 4.2vw, 4.5rem);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1024px) {
+  .site-header { padding-inline: 4.5%; gap: 14px; }
+  .main-nav { gap: clamp(10px, 1.5vw, 18px); font-size: 10px; }
+  .header-social { gap: 10px; }
+  .language-switch { margin-left: 0; }
+  .hero { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 4%; min-height: 0; }
+  .hero-image { height: clamp(360px, 48vw, 520px); }
+  .section-wrap { padding-inline: clamp(24px, 5vw, 64px); }
+  .universe-grid, .brands-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about, .about-home { gap: clamp(28px, 5vw, 64px); }
+  .about-image, .about-home-image { min-width: 0; }
+  .portfolio-strip { gap: clamp(12px, 2vw, 24px); }
+  .site-footer-reworked { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    min-height: 68px;
+    padding: 8px 20px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .brand-logo { max-width: 156px; max-height: 46px; }
+  .header-social { display: none !important; }
+  .menu-toggle { display: inline-flex !important; align-items: center; justify-content: center; order: 3; margin-left: 4px; }
+  .language-switch { order: 2; margin: 0 0 0 auto !important; font-size: 10px; }
+  .main-nav {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 14px 22px 22px;
+    background: #eee9e1;
+    border-bottom: 1px solid rgba(69,54,42,.16);
+    box-shadow: 0 14px 24px rgba(48,40,32,.08);
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+  }
+  .main-nav.open { display: flex !important; }
+  .main-nav a { min-height: 46px; display: flex; align-items: center; padding: 10px 2px; font-size: 12px; border-bottom: 1px solid rgba(69,54,42,.09); }
+  .main-nav a:last-child { border-bottom: 0; }
+
+  .hero { display: flex; flex-direction: column; min-height: 0; padding: 22px 20px 52px; gap: 24px; }
+  .hero-image { width: 100%; height: clamp(300px, 92vw, 520px); min-height: 0; }
+  .hero-copy { width: 100%; padding: 0; }
+  .hero h1, .page-hero h1 { font-size: clamp(2.15rem, 9vw, 3.5rem); line-height: 1.04; }
+  .hero-copy p, .page-hero .intro { max-width: 62ch; }
+
+  .section-wrap { padding: 56px 22px; }
+  .page-hero { padding-top: 48px; padding-bottom: 34px; }
+  .about, .about-home { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 52px 22px; }
+  .about-image, .about-home-image { width: min(100%, 520px); height: auto; aspect-ratio: 4 / 5; margin-inline: auto; }
+  .about-image img, .about-home-image img { width: 100%; height: 100%; object-fit: cover; }
+  .about-copy, .about-home-copy { width: 100%; padding: 0; }
+  .about-copy h2, .about-home-copy h2 { font-size: clamp(2rem, 8vw, 3rem); }
+
+  .universe-grid, .brands-grid { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+  .universe-grid article, .brands-grid article { min-width: 0; width: 100%; }
+  .universe-grid .card-image, .brands-grid .card-image { width: 100%; height: auto; aspect-ratio: 4 / 3; }
+  .universe-grid .card-image img, .brands-grid .card-image img { width: 100%; height: 100%; object-fit: cover; }
+  .manifesto-grid { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .manifesto-grid > div { min-width: 0; }
+
+  .universes-home { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 48px 22px; }
+  .universe-home-card { min-height: 220px; height: auto; }
+  .portfolio-home { padding: 52px 22px; }
+  .portfolio-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .portfolio-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); height: auto; gap: 12px; }
+  .portfolio-strip a { width: 100%; height: auto; aspect-ratio: 1 / 1; min-width: 0; }
+  .portfolio-strip a img { width: 100%; height: 100%; object-fit: cover; }
+  .portfolio-note { text-align: center; overflow-wrap: anywhere; }
+
+  .home-manifesto-collage { padding: 22px 16px; }
+  .manifesto-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: clamp(150px, 48vw, 230px); gap: 8px; }
+  .manifesto-photo { min-width: 0; min-height: 0; }
+  .home-page .home-manifesto-collage .manifesto-overlay {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin-top: 12px;
+    padding: 24px 20px !important;
+    transform: none !important;
+    background: rgba(33,31,30,.68) !important;
+    border-radius: 3px !important;
+  }
+
+  .closing, .closing-home { margin: 18px 14px; padding: 34px 22px; border-radius: 18px; }
+  .closing-home > div { max-width: 100%; }
+  .closing-home > img { max-width: 100%; }
+  .contact-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .contact-cards { grid-template-columns: minmax(0, 1fr); }
+  .contact-form { width: 100%; min-width: 0; }
+  .contact-form input, .contact-form select, .contact-form textarea { width: 100%; min-width: 0; min-height: 48px; }
+  .contact-form textarea { min-height: 140px; }
+
+  .site-footer-reworked { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 36px 22px 22px; }
+  .site-footer-reworked .footer-menu { display: flex; flex-wrap: wrap; gap: 12px 18px; }
+  .site-footer-reworked .footer-bottom { display: flex; flex-wrap: wrap; gap: 10px 16px; }
+  .floating-whatsapp { max-width: calc(100vw - 28px); right: 14px; bottom: max(14px, env(safe-area-inset-bottom)); }
+  .back-to-top { bottom: 86px; }
+}
+
+@media (max-width: 420px) {
+  .site-header { padding-inline: 14px; }
+  .brand-logo { max-width: 132px; }
+  .language-switch { gap: 5px; font-size: 9px; }
+  .menu-toggle { min-width: 40px; min-height: 40px; font-size: 23px; }
+  .hero { padding-inline: 15px; }
+  .hero-image { height: 330px; }
+  .section-wrap, .about, .about-home, .portfolio-home { padding-inline: 17px; }
+  .manifesto-photo-grid { grid-auto-rows: 155px; }
+  .portfolio-strip { gap: 9px; }
+  .closing, .closing-home { margin-inline: 10px; padding: 30px 18px; }
+  .site-footer-reworked { padding-inline: 18px; }
+  .floating-whatsapp-label { display: none; }
+}
+
+/* Respeita a preferência do visitante por movimento reduzido. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

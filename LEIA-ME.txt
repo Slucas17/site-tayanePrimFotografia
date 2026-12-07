@@ -1,0 +1,123 @@
+TAYANE PRIM FOTOGRAFIA — PROTÓTIPO MULTIPÁGINA
+
+Inclui:
+- index.html (Início)
+- pessoas.html (Pessoas & Momentos)
+- marcas.html (Marcas & Negócios)
+- sobre.html (Sobre)
+- contato.html (Contato)
+- style.css
+- script.js
+
+Abra index.html num navegador para começar. O protótipo usa Google Fonts e fotografias ilustrativas remotas; precisa de internet para as carregar.
+
+ANTES DE PUBLICAR:
+1. Substituir todas as imagens de referência pelas fotografias autorais aprovadas.
+2. Substituir o logótipo tipográfico provisório pelo logótipo original fornecido pela marca.
+3. Substituir INSERIR_EMAIL_AQUI e os dados de contato.
+4. Ligar o formulário a um endpoint PHP com validação, proteção anti-spam e tratamento RGPD. O mailto asual é apenas demonstrativo.
+5. Rever títulos, textos, metadados SEO, cookies/analytics e ligações sociais.
+6. Integrar os arquivos na base HTML/PHP existente do programador.
+
+Este é um protótipo front-end; não está publicado, não inclui backend, CMS, alojamento nem processamento real de formulários.
+
+
+LOGÓTIPO: foi aplicado o arquivo original fornecido pela cliente (logo-tayane-prim.webp), preservando o desenho. O site inclui ajustes responsivos para desktop, tablet e telemóvel.
+
+
+ATUALIZAÇÃO DE IDENTIDADE E CÓDIGO
+- Removido o texto HTML duplicado "FOTOGRAFIA" que aparecia por baixo do logótipo original.
+  O arquivo gráfico do logótipo mantém-se intacto.
+- Substituído LinkedIn por Facebook em cabeçalho, rodapé e página de contato.
+- O ícone Facebook é SVG incorporado no HTML e abre o perfil fornecido.
+- HTML indentado e organizado com comentários antes das principais áreas de conteúdo.
+- JavaScript comentado função a função: menu responsivo, fecho após navegação e ano automático.
+- CSS mantém comentários por blocos de identidade visual, responsividade e componentes.
+
+
+ORGANIZAÇÃO E COMENTÁRIOS DO CÓDIGO
+- HTML: indentação uniforme e comentários nas principais secções de conteúdo.
+- CSS: regras e declarações organizadas em blocos indentados; cabeçalho explica a estrutura da folha de estilos.
+- JavaScript: comentários explicam as referências aos elementos, o menu responsivo, o fecho do menu e o ano automático.
+- Redes sociais: Instagram, Facebook e WhatsApp no cabeçalho; o Facebook substitui o LinkedIn.
+- O endereço do Facebook abre o perfil fornecido pela cliente.
+
+
+ATUALIZAÇÃO DE FOTOGRAFIAS DA PÁGINA INICIAL
+- foto-capa-casal.webp: fotografia do casal aplicada à imagem de capa (hero).
+- foto-sobre-tayane.webp: retrato de Tayane aplicado à secção "Sobre Mim / Quem sou eu".
+- Os arquivos foram renomeados com nomes descritivos e consistentes.
+- Os textos alternativos (alt) foram asualizados para acessibilidade.
+- As restantes imagens e páginas não foram alteradas.
+
+
+ATUALIZAÇÃO DA PÁGINA SOBRE E ACABAMENTO DAS FOTOGRAFIAS
+- A fotografia ilustrativa da página sobre.html foi substituída pelo retrato fornecido por Tayane (foto-sobre-tayane.webp).
+- As imagens principais do site receberam cantos arredondados, recorte consistente e um acabamento visual mais asual.
+- O logótipo e os ícones não foram alterados.
+- O enquadramento do retrato foi ajustado para privilegiar o rosto e manter a fotografia natural.
+
+
+ATUALIZAÇÃO 06/12/2026: fotografia de Casais & Famílias substituída pela fotografia de gestação fornecida pela cliente. A imagem é apresentada inteira, sem corte, e o texto desta área foi revisto.
+
+
+ATUALIZAÇÃO — RETRATOS & ENSAIOS PESSOAIS
+A imagem desta secção foi substituída pelo arquivo foto-retratos-ensaios.webp. A fotografia vertical é apresentada por inteiro, sem recorte, com fundo neutro e cantos arredondados. O texto foi asualizado para uma linguagem mais contemporânea e próxima.
+
+
+Asualização: a fotografia da secção Casamentos & Celebrações foi substituída pela imagem fornecida e o texto foi renovado. A imagem está guardada localmente como foto-casamentos-celebracoes.webp.
+
+FOTOGRAFIA DE CASAMENTO
+- A imagem enviada pela fotógrafa substitui a fotografia anterior em “Casamentos & Celebrações” e na pré-visualização do portefólio da página inicial.
+- O arquivo foto-casamentos-celebracoes.webp mantém a fotografia vertical completa, sem recorte.
+
+
+ATUALIZAÇÃO 06/12/2026
+- A fotografia de Eventos & Experiências foi substituída pela imagem fornecida pela cliente (foto-eventos-experiencias.webp).
+- As quatro fotografias da página Pessoas & Momentos passam a usar molduras de dimensões iguais e a imagem integral, sem cortes.
+- As imagens são servidas localmente em WebP; a qualidade final depende também da resolução dos arquivos originais.
+
+
+ORGANIZAÇÃO DOS FICHEIROS
+------------------------
+HTML das páginas: raiz do projeto
+CSS: style.css
+JavaScript: script.js
+assets/images/branding: logótipo
+assets/images/interface: favicon
+assets/images/pessoas: retratos, famílias, casamentos, eventos e capa
+assets/images/sobre: fotografias da secção Sobre e manifesto
+
+As imagens dos cartões de Pessoas & Momentos usam agora uma proporção uniforme
+(16:10 em desktop e 4:3 em ecrãs pequenos), com recorte consistente e efeito
+suave de aproximação ao passar o rato. O efeito não é forçado em ecrãs tácteis.
+
+Para trocar uma fotografia, substisua o arquivo mantendo o mesmo nome e pasta.
+Recomendação: exportar fotografias em WebP de boa qualidade (80–90), com pelo
+menos 1600 px no lado maior para imagens de destaque.
+
+Atenção: o formulário de contato e os dados de contato devem ser confirmados
+e ligados ao processamento seguro antes de publicar o site.
+
+
+ATUALIZAÇÃO — MARCAS & NEGÓCIOS
+- A página passa a apresentar seis áreas de serviço, incluindo Direção Criativa & Produções Especiais.
+- Cada área recebeu um microtexto editorial em maiúsculas, com espaçamento entre letras, seguindo o mesmo tratamento de Pessoas & Momentos.
+- As seis imagens usam molduras uniformes, cantos arredondados e interação subtil ao passar o rato.
+- As fotografias desta página continuam a ser imagens de referência remotas e devem ser substituídas por trabalhos autorais antes da publicação.
+
+
+ATUALIZAÇÃO DE FOTOGRAFIAS — 06/12/2026
+- A fotografia de maternidade enviada foi aplicada em Casais, Famílias & Gestação e no cartão Pessoas & Momentos da página inicial.
+- A fotografia de sobremesa enviada foi aplicada em Gastronomia e no cartão Marcas & Negócios da página inicial.
+- As duas imagens estão guardadas localmente em assets/images, mantendo a organização por universos.
+
+
+OPTIMIZAÇÃO DE DESEMPENHO — 07/12/2026
+- Fotografias locais reexportadas em WebP optimizado, mantendo resolução adequada.
+- Imagens fora do primeiro ecrã carregam apenas quando necessário (lazy loading).
+- Descodificação das imagens em modo assíncrono para reduzir bloqueios visuais.
+- Imagem principal da página inicial priorizada e pré-carregada.
+- JavaScript carregado com defer para não bloquear a construção da página.
+- Renderização de secções abaixo do ecrã adiada em desktop.
+- As imagens de referência externas continuam dependentes da velocidade do serviço de origem; substituí-las por fotografias locais finais pode melhorar ainda mais o carregamento.
