@@ -6810,3 +6810,242 @@ button, a { -webkit-tap-highlight-color: transparent; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* CORREÇÃO MOBILE — galeria inicial mais compacta e consistente */
+@media (max-width: 760px) {
+  .home-page .portfolio-home {
+    padding: 34px 16px 38px !important;
+  }
+  .home-page .portfolio-head {
+    margin-bottom: 18px !important;
+    gap: 10px !important;
+  }
+  .home-page .portfolio-strip {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-auto-flow: row !important;
+    grid-auto-rows: auto !important;
+    align-content: start !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .home-page .portfolio-strip > a {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    aspect-ratio: 4 / 3 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    border-radius: 14px !important;
+  }
+  .home-page .portfolio-strip > a img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    margin: 0 !important;
+  }
+  .home-page .portfolio-note {
+    margin: 18px 0 0 !important;
+    line-height: 1.5 !important;
+  }
+  .home-page .floating-whatsapp {
+    right: 12px !important;
+    bottom: max(12px, env(safe-area-inset-bottom)) !important;
+    z-index: 110 !important;
+  }
+}
+@media (max-width: 420px) {
+  .home-page .portfolio-home { padding-inline: 14px !important; }
+  .home-page .portfolio-strip { gap: 8px !important; }
+  .home-page .site-header {
+    min-height: 62px !important;
+    padding: 7px 14px !important;
+    gap: 8px !important;
+  }
+  .home-page .brand-logo { max-width: 126px !important; max-height: 42px !important; }
+  .home-page .language-switch { margin-left: auto !important; }
+}
+
+/* PORTFÓLIO INICIAL — layout responsivo consistente em desktop, tablet e telemóvel. */
+.home-page .portfolio-strip {
+  display: grid !important;
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  grid-auto-flow: row !important;
+  grid-auto-rows: auto !important;
+  align-items: stretch !important;
+  gap: clamp(8px, 1.15vw, 16px) !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.home-page .portfolio-strip > a {
+  display: block !important;
+  position: relative !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  aspect-ratio: 4 / 3 !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+}
+.home-page .portfolio-strip > a img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  margin: 0 !important;
+}
+
+/* Tablet: duas linhas equilibradas, três fotografias por linha. */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .home-page .portfolio-home { padding: 42px 28px 46px !important; }
+  .home-page .portfolio-head { margin: 0 2% 22px !important; gap: 5% !important; }
+  .home-page .portfolio-head h2 { font-size: clamp(24px, 3.2vw, 32px) !important; }
+  .home-page .portfolio-head > p { font-size: 11px !important; padding-left: 18px !important; }
+  .home-page .portfolio-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+  }
+  .home-page .portfolio-note { margin-top: 22px !important; }
+}
+
+/* Telemóvel: grelha compacta, sem imagens soltas nem grandes espaços vazios. */
+@media (max-width: 600px) {
+  .home-page .portfolio-home { padding: 36px 17px 40px !important; }
+  .home-page .portfolio-head {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 10px !important;
+    margin: 0 0 18px !important;
+  }
+  .home-page .portfolio-head h2 { font-size: clamp(25px, 7vw, 32px) !important; }
+  .home-page .portfolio-head > p {
+    max-width: 48ch !important;
+    border-left: 0 !important;
+    border-top: 1px solid #a68c77 !important;
+    padding: 10px 0 0 !important;
+    font-size: 10px !important;
+  }
+  .home-page .portfolio-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+  }
+  .home-page .portfolio-strip > a { aspect-ratio: 4 / 3 !important; }
+  .home-page .portfolio-note { margin: 18px 0 0 !important; font-size: 8px !important; }
+}
+
+
+/* GALERIA INICIAL — cantos arredondados */
+.home-page .portfolio-strip > a {
+  border-radius: 14px !important;
+  overflow: hidden !important;
+}
+.home-page .portfolio-strip > a img {
+  border-radius: inherit !important;
+}
+
+
+/* CORRECAO DEFINITIVA — retrato da secao SOBRE MIM na pagina inicial.
+   Regra isolada e de alta especificidade para vencer estilos anteriores. */
+html body.home-page section.about-home > div.about-home-image {
+  border-radius: 64px !important;
+  overflow: hidden !important;
+  clip-path: inset(0 round 64px) !important;
+  -webkit-clip-path: inset(0 round 64px) !important;
+  isolation: isolate !important;
+}
+html body.home-page section.about-home > div.about-home-image > img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  border-radius: 64px !important;
+  clip-path: inset(0 round 64px) !important;
+  -webkit-clip-path: inset(0 round 64px) !important;
+  object-fit: cover !important;
+}
+@media (max-width: 760px) {
+  html body.home-page section.about-home > div.about-home-image,
+  html body.home-page section.about-home > div.about-home-image > img {
+    border-radius: 64px !important;
+    clip-path: inset(0 round 64px) !important;
+    -webkit-clip-path: inset(0 round 64px) !important;
+  }
+}
+
+
+/* AJUSTE FINAL — reduzir o recorte/zoom do retrato Sobre Mim na página inicial.
+   A moldura passa a respeitar a proporção vertical original da fotografia (1365x2048),
+   evitando ampliar e cortar excessivamente a imagem. */
+html body.home-page section.about-home > div.about-home-image {
+  width: min(100%, 420px) !important;
+  height: auto !important;
+  aspect-ratio: 2 / 3 !important;
+  justify-self: center;
+}
+html body.home-page section.about-home > div.about-home-image > img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  transform: none !important;
+}
+@media (max-width: 760px) {
+  html body.home-page section.about-home > div.about-home-image {
+    width: min(100%, 420px) !important;
+    height: auto !important;
+    aspect-ratio: 2 / 3 !important;
+  }
+}
+
+
+/* CAPA — tipografia editorial conforme a referência aprovada. */
+html body.home-page section.hero .hero-copy h1 {
+  font-family: "Melodrama", Georgia, serif !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  letter-spacing: -0.035em !important;
+  line-height: 0.98 !important;
+}
+
+
+/* TIPOGRAFIA EDITORIAL — repetir a fonte da capa no título do manifesto */
+.home-page .hero h1,
+.home-page .home-manifesto-collage .manifesto-overlay h2 {
+  font-family: "Bodoni Moda", "Melodrama", Georgia, serif !important;
+  font-weight: 400 !important;
+  letter-spacing: -0.035em;
+}
+
+
+/* TIPOGRAFIA GLOBAL — Bodoni Moda em todos os títulos do site */
+:root { --tp-font-display: "Bodoni Moda", Georgia, serif; }
+html body h1, html body h2, html body h3, html body h4, html body h5, html body h6,
+html body .hero h1, html body .page-hero h1, html body .manifesto h2,
+html body .closing h2, html body .section-heading, html body .portfolio-title,
+html body .universe-grid article h3, html body .universe-card-copy strong,
+html body .home-page .universe-card-copy strong, html body .contact-layout h2,
+html body .manifesto-overlay h2 {
+  font-family: "Bodoni Moda", Georgia, serif !important;
+  font-weight: 400 !important;
+  font-optical-sizing: auto;
+}
