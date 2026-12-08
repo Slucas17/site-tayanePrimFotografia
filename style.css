@@ -7018,9 +7018,9 @@ html body.home-page section.about-home > div.about-home-image > img {
 }
 
 
-/* CAPA — tipografia editorial conforme a referência aprovada. */
+/* CAPA — Bodoni Moda igual aos restantes títulos do site publicado. */
 html body.home-page section.hero .hero-copy h1 {
-  font-family: "Melodrama", Georgia, serif !important;
+  font-family: "Bodoni Moda", Georgia, serif !important;
   font-weight: 400 !important;
   font-style: normal !important;
   letter-spacing: -0.035em !important;
@@ -7048,4 +7048,51 @@ html body .manifesto-overlay h2 {
   font-family: "Bodoni Moda", Georgia, serif !important;
   font-weight: 400 !important;
   font-optical-sizing: auto;
+}
+
+/* PORTFÓLIO — centralizar apenas o bloco do título, mantendo o texto descritivo à direita. */
+.home-page .portfolio-home .portfolio-head > div {
+  text-align: center !important;
+}
+.home-page .portfolio-home .portfolio-head > div .eyebrow,
+.home-page .portfolio-home .portfolio-head > div h2 {
+  text-align: center !important;
+}
+
+
+/* AJUSTE DE RESPIRO — seção SOBRE MIM na página inicial.
+   Cria distância entre a seção anterior, o retrato e a próxima seção. */
+html body.home-page section.about-home {
+  padding-block: clamp(56px, 6vw, 84px) !important;
+  padding-inline: clamp(28px, 6vw, 84px) !important;
+  column-gap: clamp(42px, 7vw, 96px) !important;
+  row-gap: 36px !important;
+}
+html body.home-page section.about-home .about-home-copy {
+  padding: clamp(12px, 2vw, 28px) !important;
+}
+@media (max-width: 760px) {
+  html body.home-page section.about-home {
+    padding: 44px 22px 52px !important;
+    row-gap: 30px !important;
+  }
+  html body.home-page section.about-home .about-home-copy {
+    padding: 0 4px !important;
+  }
+}
+
+
+/* RETRATO SOBRE MIM — dois cantos arredondados e dois quadrados.
+   Aplicado apenas à fotografia da seção Sobre Mim na página inicial. */
+html body.home-page section.about-home > div.about-home-image {
+  border-radius: 120px 0 120px 0 !important;
+  overflow: hidden !important;
+  clip-path: inset(0 round 120px 0 120px 0) !important;
+  -webkit-clip-path: inset(0 round 120px 0 120px 0) !important;
+}
+
+html body.home-page section.about-home > div.about-home-image > img {
+  border-radius: inherit !important;
+  clip-path: inherit !important;
+  -webkit-clip-path: inherit !important;
 }
